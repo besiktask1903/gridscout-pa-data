@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T01:46:22.080344Z",
+  "last_updated": "2026-12-01T00:55:17.725785Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2026-11-30T01:46:20.506605Z"
+      "last_fetched": "2026-12-01T00:55:16.298213Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-11-30T01:46:20.813414Z"
+      "last_fetched": "2026-12-01T00:55:16.596794Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1147,7 +1147,7 @@
         },
         {
           "name": "Atlantic Energy MD LLC",
-          "rate": 0.5329,
+          "rate": 0.5389,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1206,21 +1206,6 @@
           "service_area": null
         },
         {
-          "name": "Atlantic Energy MD LLC",
-          "rate": 0.5779,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 24,
-          "early_termination_fee": "$75.00",
-          "introductory": "No",
-          "promotional_details": "Experience peace of mind with our Secure Choice plan. Lock in a fixed rate. No monthly base fee!",
-          "monthly_fee": null,
-          "website_url": "https://enroll.atlanticenergyco.com/?promoCode=paswitchgas",
-          "signup_url": "https://enroll.atlanticenergyco.com/?promoCode=paswitchgas",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "Major Energy Services",
           "rate": 0.579,
           "rate_type": "Fixed",
@@ -1232,6 +1217,21 @@
           "monthly_fee": null,
           "website_url": "https://majorenergy.com/enroll/?UtilityId=133&ProductId=147238",
           "signup_url": "https://majorenergy.com/enroll/?UtilityId=133&ProductId=147238",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Atlantic Energy MD LLC",
+          "rate": 0.5799,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 24,
+          "early_termination_fee": "$75.00",
+          "introductory": "No",
+          "promotional_details": "Experience peace of mind with our Secure Choice plan. Lock in a fixed rate. No monthly base fee!",
+          "monthly_fee": null,
+          "website_url": "https://enroll.atlanticenergyco.com/?promoCode=paswitchgas",
+          "signup_url": "https://enroll.atlanticenergyco.com/?promoCode=paswitchgas",
           "bundle_required": false,
           "service_area": null
         },
@@ -1645,7 +1645,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 41,
-      "last_fetched": "2026-11-30T01:46:21.254773Z"
+      "last_fetched": "2026-12-01T00:55:16.973647Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -2138,7 +2138,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-11-30T01:46:21.544967Z"
+      "last_fetched": "2026-12-01T00:55:17.296363Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2376,15 +2376,15 @@
       ],
       "unlimited_suppliers": [],
       "count": 15,
-      "last_fetched": "2026-11-30T01:46:21.776926Z"
+      "last_fetched": "2026-12-01T00:55:17.469234Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
       "rate_unit": "Ccf",
-      "sco_rate": 0.76654,
+      "sco_rate": 0.73369,
       "sco_effective_date": null,
-      "sco_previous_rate": 0.76795,
-      "sco_previous_date": "2026-10-01",
+      "sco_previous_rate": 0.76654,
+      "sco_previous_date": "2026-11-30",
       "suppliers": [
         {
           "name": "American Power and Gas of Pennsylvania LLC",
@@ -2899,7 +2899,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 34,
-      "last_fetched": "2026-11-30T01:46:22.080106Z"
+      "last_fetched": "2026-12-01T00:55:17.725607Z"
     }
   }
 }

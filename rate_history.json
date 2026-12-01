@@ -303,6 +303,14 @@
       "entity_name": "West Penn Power",
       "old_rate": 0.12075,
       "new_rate": 0.12386
+    },
+    {
+      "date": "2026-12-01T00:55:11.131863Z",
+      "type": "utility_sco",
+      "entity_id": "ugi_gas",
+      "entity_name": "UGI Utilities",
+      "old_rate": 0.76654,
+      "new_rate": 0.73369
     }
   ],
   "last_known_rates": {
@@ -317,7 +325,7 @@
     "gas_sco_national_fuel_gas": 0.54916,
     "gas_sco_peoples_gas": 3.5749,
     "gas_sco_pgw": 0.50139,
-    "gas_sco_ugi_gas": 0.76654,
+    "gas_sco_ugi_gas": 0.73369,
     "gas_sco_peco_gas": 0.65045
   }
 }
