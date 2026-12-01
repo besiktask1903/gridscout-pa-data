@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T00:55:17.725785Z",
+  "last_updated": "2026-12-01T15:56:52.401758Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -130,21 +130,6 @@
           "service_area": null
         },
         {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.379,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "120.00",
-          "introductory": "No",
-          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "bundle_required": true,
-          "service_area": null
-        },
-        {
           "name": "CleanSky Energy",
           "rate": 0.399,
           "rate_type": "Fixed",
@@ -220,6 +205,21 @@
           "service_area": null
         },
         {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.409,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "bundle_required": true,
+          "service_area": null
+        },
+        {
           "name": "WGL Energy Services",
           "rate": 0.422,
           "rate_type": "Fixed",
@@ -231,6 +231,21 @@
           "monthly_fee": null,
           "website_url": "https://www.wglenergy.com/",
           "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Direct Energy",
+          "rate": 0.429,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 10,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
+          "signup_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -306,21 +321,6 @@
           "monthly_fee": null,
           "website_url": "http://www.constellation.com/rateboard",
           "signup_url": "http://www.constellation.com/rateboard",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Direct Energy",
-          "rate": 0.479,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 11,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -460,6 +460,21 @@
           "service_area": null
         },
         {
+          "name": "Direct Energy",
+          "rate": 0.529,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 18,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
+          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Verde Energy USA Pennsylvania LLC",
           "rate": 0.531,
           "rate_type": "Fixed",
@@ -561,21 +576,6 @@
           "monthly_fee": null,
           "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
           "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Direct Energy",
-          "rate": 0.559,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 18,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2026-12-01T00:55:16.298213Z"
+      "last_fetched": "2026-12-01T15:56:50.502519Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -712,21 +712,6 @@
       "sco_previous_rate": 0.58613,
       "sco_previous_date": "2026-07-31",
       "suppliers": [
-        {
-          "name": "Pennsylvania Gas & Electric",
-          "rate": 0.425,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 10,
-          "early_termination_fee": "PR",
-          "introductory": "No",
-          "promotional_details": "Get peace of mind with a fixed rate for 10 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
-          "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=CA8BD5CD-86C8-40DB-91D4-9569D907213D&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=849F537A-025A-4E4A-8340-B7A8F2CEB3A0&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=CA8BD5CD-86C8-40DB-91D4-9569D907213D&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=849F537A-025A-4E4A-8340-B7A8F2CEB3A0&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "bundle_required": false,
-          "service_area": null
-        },
         {
           "name": "Pennsylvania Gas & Electric",
           "rate": 0.43,
@@ -744,7 +729,22 @@
         },
         {
           "name": "Pennsylvania Gas & Electric",
-          "rate": 0.46,
+          "rate": 0.43,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 10,
+          "early_termination_fee": "PR",
+          "introductory": "No",
+          "promotional_details": "Get peace of mind with a fixed rate for 10 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
+          "monthly_fee": null,
+          "website_url": "https://shopping.pagande.com/cust/?PID=CA8BD5CD-86C8-40DB-91D4-9569D907213D&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=619067FB-3283-494D-BADD-AA2BC295FC98&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=CA8BD5CD-86C8-40DB-91D4-9569D907213D&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=619067FB-3283-494D-BADD-AA2BC295FC98&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Pennsylvania Gas & Electric",
+          "rate": 0.4581,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 15,
@@ -752,8 +752,8 @@
           "introductory": "No",
           "promotional_details": "Get peace of mind with a fixed rate for 15 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
           "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=EC012F38-DE9C-459D-A3C0-ACF1DE1C873C&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=849F537A-025A-4E4A-8340-B7A8F2CEB3A0&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=EC012F38-DE9C-459D-A3C0-ACF1DE1C873C&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=849F537A-025A-4E4A-8340-B7A8F2CEB3A0&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "website_url": "https://shopping.pagande.com/cust/?PID=EC012F38-DE9C-459D-A3C0-ACF1DE1C873C&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=619067FB-3283-494D-BADD-AA2BC295FC98&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=EC012F38-DE9C-459D-A3C0-ACF1DE1C873C&UID=88011281-722F-4AEE-99E8-6BD27F44DB8D&OID=619067FB-3283-494D-BADD-AA2BC295FC98&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
           "service_area": null
         },
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-01T00:55:16.596794Z"
+      "last_fetched": "2026-12-01T15:56:51.038041Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1027,32 +1027,17 @@
       "suppliers": [
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.4084,
+          "rate": 0.4055,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
-          "early_termination_fee": "120.00",
+          "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
           "monthly_fee": null,
           "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
           "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
           "bundle_required": true,
-          "service_area": null
-        },
-        {
-          "name": "Pennsylvania Gas & Electric",
-          "rate": 0.409,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "0",
-          "introductory": "No",
-          "promotional_details": "Get peace of mind with a fixed rate for 12 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
-          "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=585B535C-0E4F-4E7A-A590-42A4F090E931&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=BC76A6A1-8260-47D7-9018-6709978A3894&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=585B535C-0E4F-4E7A-A590-42A4F090E931&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=BC76A6A1-8260-47D7-9018-6709978A3894&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "bundle_required": false,
           "service_area": null
         },
         {
@@ -1072,7 +1057,22 @@
         },
         {
           "name": "Pennsylvania Gas & Electric",
-          "rate": 0.449,
+          "rate": 0.419,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "0",
+          "introductory": "No",
+          "promotional_details": "Get peace of mind with a fixed rate for 12 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
+          "monthly_fee": null,
+          "website_url": "https://shopping.pagande.com/cust/?PID=585B535C-0E4F-4E7A-A590-42A4F090E931&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=85133B5B-F023-4F02-965C-8DCB69ABC282&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=585B535C-0E4F-4E7A-A590-42A4F090E931&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=85133B5B-F023-4F02-965C-8DCB69ABC282&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Pennsylvania Gas & Electric",
+          "rate": 0.439,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 18,
@@ -1080,8 +1080,8 @@
           "introductory": "No",
           "promotional_details": "Get peace of mind with a fixed rate for 18 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
           "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=2D74D4FB-0475-496B-9A68-D9F2A51886F7&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=BC76A6A1-8260-47D7-9018-6709978A3894&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=2D74D4FB-0475-496B-9A68-D9F2A51886F7&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=BC76A6A1-8260-47D7-9018-6709978A3894&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "website_url": "https://shopping.pagande.com/cust/?PID=2D74D4FB-0475-496B-9A68-D9F2A51886F7&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=85133B5B-F023-4F02-965C-8DCB69ABC282&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=2D74D4FB-0475-496B-9A68-D9F2A51886F7&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=85133B5B-F023-4F02-965C-8DCB69ABC282&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
           "service_area": null
         },
@@ -1117,7 +1117,7 @@
         },
         {
           "name": "Direct Energy",
-          "rate": 0.519,
+          "rate": 0.479,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 6,
@@ -1161,6 +1161,21 @@
           "service_area": null
         },
         {
+          "name": "Direct Energy",
+          "rate": 0.539,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
+          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Shipley Energy",
           "rate": 0.549,
           "rate_type": "Fixed",
@@ -1192,16 +1207,16 @@
         },
         {
           "name": "Direct Energy",
-          "rate": 0.569,
+          "rate": 0.579,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
-          "term_months": 12,
+          "term_months": 18,
           "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "This plan is for new customers only who enroll via the Web.",
           "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
+          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
+          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -1307,21 +1322,6 @@
           "monthly_fee": null,
           "website_url": "https://enroll.cleanskyenergy.com/NE_Home/index?ProductCode=RN00016072&Term=36&Promo=PAPOWER",
           "signup_url": "https://enroll.cleanskyenergy.com/NE_Home/index?ProductCode=RN00016072&Term=36&Promo=PAPOWER",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Direct Energy",
-          "rate": 0.609,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 18,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -1645,7 +1645,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 41,
-      "last_fetched": "2026-12-01T00:55:16.973647Z"
+      "last_fetched": "2026-12-01T15:56:51.526227Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -2138,7 +2138,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-01T00:55:17.296363Z"
+      "last_fetched": "2026-12-01T15:56:51.832698Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2180,11 +2180,11 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.609,
+          "rate": 0.629,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
-          "early_termination_fee": "120.00",
+          "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
           "monthly_fee": null,
@@ -2250,21 +2250,6 @@
           "monthly_fee": null,
           "website_url": "https://signup.sfeenergy.com/",
           "signup_url": "https://signup.sfeenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Pennsylvania Energy",
-          "rate": 0.699,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "$10 per remaining month",
-          "introductory": "No",
-          "promotional_details": "BONUS - offer includes a $30 digital Visa Reward Card! (Promo Code GASPGW30).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf for the length of your contract.",
-          "monthly_fee": null,
-          "website_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
-          "signup_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2344,6 +2329,21 @@
           "service_area": null
         },
         {
+          "name": "Pennsylvania Energy",
+          "rate": 0.899,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "$10 per remaining month",
+          "introductory": "No",
+          "promotional_details": "BONUS - offer includes a $30 digital Visa Reward Card! (Promo Code GASPGW30).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf for the length of your contract.",
+          "monthly_fee": null,
+          "website_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
+          "signup_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Alpha Gas and Electric LLC",
           "rate": 1.2,
           "rate_type": "Fixed",
@@ -2376,7 +2376,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 15,
-      "last_fetched": "2026-12-01T00:55:17.469234Z"
+      "last_fetched": "2026-12-01T15:56:52.078267Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2432,36 +2432,6 @@
           "service_area": null
         },
         {
-          "name": "Pennsylvania Gas & Electric",
-          "rate": 0.625,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 10,
-          "early_termination_fee": "PR",
-          "introductory": "No",
-          "promotional_details": "Get peace of mind with a fixed rate for 10 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
-          "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=928068D0-FF41-498E-8755-BC3262AB7BB3&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=46765195-C7AF-4F6E-A1E7-47AAAA5F746C&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=928068D0-FF41-498E-8755-BC3262AB7BB3&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=46765195-C7AF-4F6E-A1E7-47AAAA5F746C&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Pennsylvania Gas & Electric",
-          "rate": 0.625,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 15,
-          "early_termination_fee": "PR",
-          "introductory": "No",
-          "promotional_details": "Get peace of mind with a fixed rate for 15 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
-          "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=259CABDC-8E7C-4DC0-A476-FF73EC2C6A04&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=46765195-C7AF-4F6E-A1E7-47AAAA5F746C&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=259CABDC-8E7C-4DC0-A476-FF73EC2C6A04&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=46765195-C7AF-4F6E-A1E7-47AAAA5F746C&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "CleanSky Energy",
           "rate": 0.635,
           "rate_type": "Fixed",
@@ -2492,17 +2462,17 @@
           "service_area": null
         },
         {
-          "name": "Pennsylvania Gas & Electric",
-          "rate": 0.6429,
+          "name": "Rhoads Energy",
+          "rate": 0.65,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
-          "early_termination_fee": "ETF dependent on remaining term length",
+          "early_termination_fee": "$70",
           "introductory": "No",
-          "promotional_details": "Get peace of mind with a fixed rate for 12 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
-          "monthly_fee": null,
-          "website_url": "https://shopping.pagande.com/cust/?PID=7C9322DB-DFC1-4E4C-941F-AB62E942949A&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=46765195-C7AF-4F6E-A1E7-47AAAA5F746C&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
-          "signup_url": "https://shopping.pagande.com/cust/?PID=7C9322DB-DFC1-4E4C-941F-AB62E942949A&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=46765195-C7AF-4F6E-A1E7-47AAAA5F746C&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "promotional_details": "Plus $1.00 per month customer charge.  $.650 per ccf rate is for residential only.",
+          "monthly_fee": 1.0,
+          "website_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-ugi/",
+          "signup_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-ugi/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2522,17 +2492,47 @@
           "service_area": null
         },
         {
-          "name": "Rhoads Energy",
-          "rate": 0.669,
+          "name": "Pennsylvania Gas & Electric",
+          "rate": 0.675,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
-          "early_termination_fee": "$70",
+          "early_termination_fee": "ETF dependent on remaining term length",
           "introductory": "No",
-          "promotional_details": "Plus $1.00 per month customer charge.  $.669 per ccf rate is for residential only.",
-          "monthly_fee": 1.0,
-          "website_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-ugi/",
-          "signup_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-ugi/",
+          "promotional_details": "Get peace of mind with a fixed rate for 12 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
+          "monthly_fee": null,
+          "website_url": "https://shopping.pagande.com/cust/?PID=7C9322DB-DFC1-4E4C-941F-AB62E942949A&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=0942C864-1946-4903-AFD2-BF4FCE300700&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=7C9322DB-DFC1-4E4C-941F-AB62E942949A&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=0942C864-1946-4903-AFD2-BF4FCE300700&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Pennsylvania Gas & Electric",
+          "rate": 0.675,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 10,
+          "early_termination_fee": "PR",
+          "introductory": "No",
+          "promotional_details": "Get peace of mind with a fixed rate for 10 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
+          "monthly_fee": null,
+          "website_url": "https://shopping.pagande.com/cust/?PID=928068D0-FF41-498E-8755-BC3262AB7BB3&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=0942C864-1946-4903-AFD2-BF4FCE300700&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=928068D0-FF41-498E-8755-BC3262AB7BB3&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=0942C864-1946-4903-AFD2-BF4FCE300700&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Pennsylvania Gas & Electric",
+          "rate": 0.675,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 15,
+          "early_termination_fee": "PR",
+          "introductory": "No",
+          "promotional_details": "Get peace of mind with a fixed rate for 15 months - plus, $50 in Reward Dollars every month once your account's active. Special offer for new, online customers.",
+          "monthly_fee": null,
+          "website_url": "https://shopping.pagande.com/cust/?PID=259CABDC-8E7C-4DC0-A476-FF73EC2C6A04&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=0942C864-1946-4903-AFD2-BF4FCE300700&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
+          "signup_url": "https://shopping.pagande.com/cust/?PID=259CABDC-8E7C-4DC0-A476-FF73EC2C6A04&UID=0F07420A-5C99-4727-83FA-7E865EFF27E5&OID=0942C864-1946-4903-AFD2-BF4FCE300700&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
           "service_area": null
         },
@@ -2548,21 +2548,6 @@
           "monthly_fee": 14.9,
           "website_url": "https://signup.sfeenergy.com/",
           "signup_url": "https://signup.sfeenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Direct Energy",
-          "rate": 0.689,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 6,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -2628,7 +2613,22 @@
         },
         {
           "name": "Direct Energy",
-          "rate": 0.749,
+          "rate": 0.709,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 6,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
+          "signup_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Direct Energy",
+          "rate": 0.739,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -2668,21 +2668,6 @@
           "monthly_fee": null,
           "website_url": "https://enroll.americanelectricrates.com/enrollment?productCode=18530",
           "signup_url": "https://enroll.americanelectricrates.com/enrollment?productCode=18530",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Direct Energy",
-          "rate": 0.759,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 18,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -2788,6 +2773,21 @@
           "monthly_fee": null,
           "website_url": "https://www.wglenergy.com/",
           "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Direct Energy",
+          "rate": 0.779,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 18,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
+          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -2899,7 +2899,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 34,
-      "last_fetched": "2026-12-01T00:55:17.725607Z"
+      "last_fetched": "2026-12-01T15:56:52.401567Z"
     }
   }
 }
