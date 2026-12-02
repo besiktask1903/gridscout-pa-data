@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T15:56:52.401758Z",
+  "last_updated": "2026-12-02T10:01:51.271767Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -17,7 +17,7 @@
           "term_months": 12,
           "early_termination_fee": "$10 per remaining month",
           "introductory": "No",
-          "promotional_details": "BONUS - offer includes a $30 digital Visa Reward Card! (Promo Code GASCPA30).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per therm for the length of your contract.",
+          "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code GASCPA50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per therm for the length of your contract.",
           "monthly_fee": null,
           "website_url": "https://www.pennsylvaniaenergy.com/gascpa30/",
           "signup_url": "https://www.pennsylvaniaenergy.com/gascpa30/",
@@ -130,6 +130,21 @@
           "service_area": null
         },
         {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.379,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "bundle_required": true,
+          "service_area": null
+        },
+        {
           "name": "CleanSky Energy",
           "rate": 0.399,
           "rate_type": "Fixed",
@@ -202,21 +217,6 @@
           "website_url": "https://shopping.energyharbor.com/cust/?PID=0E751E6A-6A67-469A-916D-DEC330306279&UID=9FE020A0-C737-487F-A2FE-FD67B60CE3E6&OID=952E60D8-DEFE-4BB6-9EEB-4FB7B08432C3&RFID=PAPS&PUC=1&STATE=PA&SN=EH&CT=G&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.energyharbor.com/cust/?PID=0E751E6A-6A67-469A-916D-DEC330306279&UID=9FE020A0-C737-487F-A2FE-FD67B60CE3E6&OID=952E60D8-DEFE-4BB6-9EEB-4FB7B08432C3&RFID=PAPS&PUC=1&STATE=PA&SN=EH&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.409,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "bundle_required": true,
           "service_area": null
         },
         {
@@ -446,10 +446,25 @@
         },
         {
           "name": "Symmetry Energy Solutions LLC",
-          "rate": 0.525,
+          "rate": 0.499,
           "rate_type": "Fixed",
           "rate_unit": "therm",
           "term_months": 8,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 0.525,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
           "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
@@ -550,21 +565,6 @@
           "service_area": null
         },
         {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 0.555,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "Direct Energy",
           "rate": 0.559,
           "rate_type": "Fixed",
@@ -580,6 +580,21 @@
           "service_area": null
         },
         {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 0.579,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 24,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Constellation Energy",
           "rate": 0.599,
           "rate_type": "Variable",
@@ -591,21 +606,6 @@
           "monthly_fee": null,
           "website_url": "http://www.constellation.com/rateboard",
           "signup_url": "http://www.constellation.com/rateboard",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 0.599,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 24,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
           "bundle_required": false,
           "service_area": null
         },
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2026-12-01T15:56:50.502519Z"
+      "last_fetched": "2026-12-02T10:01:49.960770Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-01T15:56:51.038041Z"
+      "last_fetched": "2026-12-02T10:01:50.202125Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1027,7 +1027,7 @@
       "suppliers": [
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.4055,
+          "rate": 0.3874,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1645,7 +1645,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 41,
-      "last_fetched": "2026-12-01T15:56:51.526227Z"
+      "last_fetched": "2026-12-02T10:01:50.578516Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -1663,7 +1663,7 @@
           "term_months": 12,
           "early_termination_fee": "$10 per remaining month",
           "introductory": "No",
-          "promotional_details": "BONUS - offer includes a $30 digital Visa Reward Card! (Promo Code: GASPEQ30).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Mcf for the length of your contract.  Currently not servicing legacy TWP customers",
+          "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code: GASPEQ50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Mcf for the length of your contract.  Currently not servicing legacy TWP customers",
           "monthly_fee": null,
           "website_url": "https://www.pennsylvaniaenergy.com/gaspeq30/",
           "signup_url": "https://www.pennsylvaniaenergy.com/gaspeq30/",
@@ -1721,6 +1721,21 @@
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 8,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 3.89,
+          "rate_type": "Fixed",
+          "rate_unit": "Mcf",
+          "term_months": 12,
           "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
@@ -1810,7 +1825,7 @@
           "rate": 4.25,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
-          "term_months": 12,
+          "term_months": 24,
           "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
@@ -1892,21 +1907,6 @@
           "monthly_fee": null,
           "website_url": "https://www.pennsylvaniaenergy.com/list-plans/?rateClassCode=01&ldcCode=PEQ",
           "signup_url": "https://www.pennsylvaniaenergy.com/list-plans/?rateClassCode=01&ldcCode=PEQ",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 4.55,
-          "rate_type": "Fixed",
-          "rate_unit": "Mcf",
-          "term_months": 24,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2138,7 +2138,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-01T15:56:51.832698Z"
+      "last_fetched": "2026-12-02T10:01:50.832504Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2180,7 +2180,7 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.629,
+          "rate": 0.609,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -2336,7 +2336,7 @@
           "term_months": 12,
           "early_termination_fee": "$10 per remaining month",
           "introductory": "No",
-          "promotional_details": "BONUS - offer includes a $30 digital Visa Reward Card! (Promo Code GASPGW30).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf for the length of your contract.",
+          "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code GASPGW50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf for the length of your contract.",
           "monthly_fee": null,
           "website_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
           "signup_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
@@ -2376,7 +2376,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 15,
-      "last_fetched": "2026-12-01T15:56:52.078267Z"
+      "last_fetched": "2026-12-02T10:01:51.019648Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2409,7 +2409,7 @@
           "term_months": 12,
           "early_termination_fee": "$10 per remaining month",
           "introductory": "No",
-          "promotional_details": "BONUS - offer includes a $30 digital Visa Reward Card! (Promo Code GASUGI30).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf and a $3.99 supplier customer charge for the length of your contract.",
+          "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code GASUGI50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf and a $3.99 supplier customer charge for the length of your contract.",
           "monthly_fee": 3.99,
           "website_url": "https://www.pennsylvaniaenergy.com/gasugi30/",
           "signup_url": "https://www.pennsylvaniaenergy.com/gasugi30/",
@@ -2899,7 +2899,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 34,
-      "last_fetched": "2026-12-01T15:56:52.401567Z"
+      "last_fetched": "2026-12-02T10:01:51.271518Z"
     }
   }
 }
