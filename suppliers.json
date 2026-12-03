@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T10:01:51.271767Z",
+  "last_updated": "2026-12-03T14:24:21.284638Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -11,6 +11,21 @@
       "suppliers": [
         {
           "name": "Pennsylvania Energy",
+          "rate": 0.299,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 6,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://www.pennsylvaniaenergy.com/list-plans/?rateClassCode=01&ldcCode=PGW",
+          "signup_url": "https://www.pennsylvaniaenergy.com/list-plans/?rateClassCode=01&ldcCode=PGW",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Pennsylvania Energy",
           "rate": 0.339,
           "rate_type": "Fixed",
           "rate_unit": "therm",
@@ -19,8 +34,8 @@
           "introductory": "No",
           "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code GASCPA50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per therm for the length of your contract.",
           "monthly_fee": null,
-          "website_url": "https://www.pennsylvaniaenergy.com/gascpa30/",
-          "signup_url": "https://www.pennsylvaniaenergy.com/gascpa30/",
+          "website_url": "https://www.pennsylvaniaenergy.com/gascpa50/",
+          "signup_url": "https://www.pennsylvaniaenergy.com/gascpa50/",
           "bundle_required": false,
           "service_area": null
         },
@@ -701,8 +716,8 @@
         }
       ],
       "unlimited_suppliers": [],
-      "count": 46,
-      "last_fetched": "2026-12-02T10:01:49.960770Z"
+      "count": 47,
+      "last_fetched": "2026-12-03T14:24:19.307950Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1030,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-02T10:01:50.202125Z"
+      "last_fetched": "2026-12-03T14:24:19.662872Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1027,7 +1042,7 @@
       "suppliers": [
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.3874,
+          "rate": 0.3906,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1187,6 +1202,21 @@
           "monthly_fee": null,
           "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
           "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Rhoads Energy",
+          "rate": 0.5578,
+          "rate_type": "Variable",
+          "rate_unit": "Ccf",
+          "term_months": null,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Variable price: $.5578 per ccf - month to month rate term and $1.00 per month customer charge. This rate is for residential only.",
+          "monthly_fee": 1.0,
+          "website_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-peco/",
+          "signup_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-peco/",
           "bundle_required": false,
           "service_area": null
         },
@@ -1352,21 +1382,6 @@
           "monthly_fee": null,
           "website_url": "https://www.wglenergy.com/",
           "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Rhoads Energy",
-          "rate": 0.6179,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": null,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Variable price: $.6179 per ccf - month to month rate term and $1.00 per month customer charge. This rate is for residential only.",
-          "monthly_fee": 1.0,
-          "website_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-peco/",
-          "signup_url": "https://www.rhoadsenergy.com/fuels/natural-gas/natural-gas-landing-page-compare-rates/compare-peco/",
           "bundle_required": false,
           "service_area": null
         },
@@ -1596,6 +1611,21 @@
           "service_area": null
         },
         {
+          "name": "Energy Co-op",
+          "rate": 1.0499,
+          "rate_type": "Variable",
+          "rate_unit": "Ccf",
+          "term_months": null,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Choose 100% renewable natural gas (RNG) from The Energy Co-op, Pennsylvania\u2019s only nonprofit energy supplier offering sustainable biogas recovered from landfills, with no drilling or fracking. As a member-owned cooperative, we are committed to clean, local energy and our members directly invest in a more sustainable future with every bill.   Click \u201cSee Offer Details\u201d to learn more.",
+          "monthly_fee": null,
+          "website_url": "https://www.theenergy.coop/services-we-offer/natural-gas/",
+          "signup_url": "https://www.theenergy.coop/services-we-offer/natural-gas/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Alpha Gas and Electric LLC",
           "rate": 1.09,
           "rate_type": "Fixed",
@@ -1624,28 +1654,13 @@
           "signup_url": "https://enroll.americanelectricrates.com/enrollment?productCode=19459",
           "bundle_required": false,
           "service_area": null
-        },
-        {
-          "name": "Energy Co-op",
-          "rate": 1.3999,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": null,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Choose 100% renewable natural gas (RNG) from The Energy Co-op, Pennsylvania\u2019s only nonprofit energy supplier offering sustainable biogas recovered from landfills, with no drilling or fracking. As a member-owned cooperative, we are committed to clean, local energy and our members directly invest in a more sustainable future with every bill.   Click \u201cSee Offer Details\u201d to learn more.",
-          "monthly_fee": null,
-          "website_url": "https://www.theenergy.coop/services-we-offer/natural-gas/",
-          "signup_url": "https://www.theenergy.coop/services-we-offer/natural-gas/",
-          "bundle_required": false,
-          "service_area": null
         }
       ],
       "unlimited_suppliers": [
         "AAA Energy by Santanna"
       ],
       "count": 41,
-      "last_fetched": "2026-12-02T10:01:50.578516Z"
+      "last_fetched": "2026-12-03T14:24:20.211007Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -1665,8 +1680,8 @@
           "introductory": "No",
           "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code: GASPEQ50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Mcf for the length of your contract.  Currently not servicing legacy TWP customers",
           "monthly_fee": null,
-          "website_url": "https://www.pennsylvaniaenergy.com/gaspeq30/",
-          "signup_url": "https://www.pennsylvaniaenergy.com/gaspeq30/",
+          "website_url": "https://www.pennsylvaniaenergy.com/gaspeq50/",
+          "signup_url": "https://www.pennsylvaniaenergy.com/gaspeq50/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2138,7 +2153,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-02T10:01:50.832504Z"
+      "last_fetched": "2026-12-03T14:24:20.608618Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2338,8 +2353,8 @@
           "introductory": "No",
           "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code GASPGW50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf for the length of your contract.",
           "monthly_fee": null,
-          "website_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
-          "signup_url": "https://www.pennsylvaniaenergy.com/gaspgw30/",
+          "website_url": "https://www.pennsylvaniaenergy.com/gaspgw50/",
+          "signup_url": "https://www.pennsylvaniaenergy.com/gaspgw50/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2360,7 +2375,7 @@
         },
         {
           "name": "Energy Co-op",
-          "rate": 1.8999,
+          "rate": 1.7999,
           "rate_type": "Variable",
           "rate_unit": "Ccf",
           "term_months": null,
@@ -2376,7 +2391,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 15,
-      "last_fetched": "2026-12-02T10:01:51.019648Z"
+      "last_fetched": "2026-12-03T14:24:20.919230Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2411,8 +2426,8 @@
           "introductory": "No",
           "promotional_details": "BONUS - offer includes a $50 digital Visa Reward Card! (Promo Code GASUGI50).  This fixed price plan gives you the peace of mind of knowing exactly what you will pay for the gas you use over the 12 months of your contract. If you choose our 12-Month Fixed Plan, you will be billed at a fixed price per Ccf and a $3.99 supplier customer charge for the length of your contract.",
           "monthly_fee": 3.99,
-          "website_url": "https://www.pennsylvaniaenergy.com/gasugi30/",
-          "signup_url": "https://www.pennsylvaniaenergy.com/gasugi30/",
+          "website_url": "https://www.pennsylvaniaenergy.com/gasugi50/",
+          "signup_url": "https://www.pennsylvaniaenergy.com/gasugi50/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2899,7 +2914,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 34,
-      "last_fetched": "2026-12-02T10:01:51.271518Z"
+      "last_fetched": "2026-12-03T14:24:21.284412Z"
     }
   }
 }
