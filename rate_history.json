@@ -311,6 +311,22 @@
       "entity_name": "UGI Utilities",
       "old_rate": 0.76654,
       "new_rate": 0.73369
+    },
+    {
+      "date": "2026-12-04T20:15:13.141032Z",
+      "type": "utility_sco",
+      "entity_id": "peco_gas",
+      "entity_name": "PECO Gas",
+      "old_rate": 0.65045,
+      "new_rate": 0.58723
+    },
+    {
+      "date": "2026-12-04T20:15:13.141052Z",
+      "type": "utility_sco",
+      "entity_id": "ugi_gas",
+      "entity_name": "UGI Utilities",
+      "old_rate": 0.73369,
+      "new_rate": 0.73545
     }
   ],
   "last_known_rates": {
@@ -325,7 +341,7 @@
     "gas_sco_national_fuel_gas": 0.54916,
     "gas_sco_peoples_gas": 3.5749,
     "gas_sco_pgw": 0.50139,
-    "gas_sco_ugi_gas": 0.73369,
-    "gas_sco_peco_gas": 0.65045
+    "gas_sco_ugi_gas": 0.73545,
+    "gas_sco_peco_gas": 0.58723
   }
 }
