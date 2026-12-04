@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T14:24:21.284638Z",
+  "last_updated": "2026-12-04T08:51:20.777932Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -475,6 +475,21 @@
           "service_area": null
         },
         {
+          "name": "City Power & Gas PA",
+          "rate": 0.5076,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://enrollment.citypowerandgas.com/home",
+          "signup_url": "https://enrollment.citypowerandgas.com/home",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Symmetry Energy Solutions LLC",
           "rate": 0.525,
           "rate_type": "Fixed",
@@ -516,21 +531,6 @@
           "monthly_fee": null,
           "website_url": "https://www.verdeenergy.com/",
           "signup_url": "https://www.verdeenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "City Power & Gas PA",
-          "rate": 0.5336,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "https://enrollment.citypowerandgas.com/home",
-          "signup_url": "https://enrollment.citypowerandgas.com/home",
           "bundle_required": false,
           "service_area": null
         },
@@ -625,21 +625,6 @@
           "service_area": null
         },
         {
-          "name": "Agway Energy Services",
-          "rate": 0.609,
-          "rate_type": "Variable",
-          "rate_unit": "therm",
-          "term_months": null,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "To help you make the most informed decision, this rate reflects our current variable rate for newly enrolled customers and includes Agway\u2019s EnergyGuard\u00ae repair program. This valuable coverage comes with your commodity supply and provides around-the-clock peace-of-mind repair protection for your primary furnace or boiler in your home, 24 hours a day, 7 days a week.",
-          "monthly_fee": null,
-          "website_url": "http://www.agwayenergy.com/",
-          "signup_url": "http://www.agwayenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "NOVEC Energy Solutions",
           "rate": 0.65,
           "rate_type": "Fixed",
@@ -666,6 +651,21 @@
           "monthly_fee": null,
           "website_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
           "signup_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Agway Energy Services",
+          "rate": 0.669,
+          "rate_type": "Variable",
+          "rate_unit": "therm",
+          "term_months": null,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "To help you make the most informed decision, this rate reflects our current variable rate for newly enrolled customers and includes Agway\u2019s EnergyGuard\u00ae repair program. This valuable coverage comes with your commodity supply and provides around-the-clock peace-of-mind repair protection for your primary furnace or boiler in your home, 24 hours a day, 7 days a week.",
+          "monthly_fee": null,
+          "website_url": "http://www.agwayenergy.com/",
+          "signup_url": "http://www.agwayenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -717,7 +717,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 47,
-      "last_fetched": "2026-12-03T14:24:19.307950Z"
+      "last_fetched": "2026-12-04T08:51:19.205800Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -983,21 +983,6 @@
           "service_area": null
         },
         {
-          "name": "Agway Energy Services",
-          "rate": 0.829,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": null,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "To help you make the most informed decision, this rate reflects our current variable rate for newly enrolled customers and includes Agway\u2019s EnergyGuard\u00ae repair program. This valuable coverage comes with your commodity supply and provides around-the-clock peace-of-mind repair protection for your primary furnace or boiler in your home, 24 hours a day, 7 days a week.",
-          "monthly_fee": null,
-          "website_url": "http://www.agwayenergy.com/",
-          "signup_url": "http://www.agwayenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "IGS Energy",
           "rate": 0.859,
           "rate_type": "Fixed",
@@ -1009,6 +994,21 @@
           "monthly_fee": null,
           "website_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
           "signup_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Agway Energy Services",
+          "rate": 0.889,
+          "rate_type": "Variable",
+          "rate_unit": "Ccf",
+          "term_months": null,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "To help you make the most informed decision, this rate reflects our current variable rate for newly enrolled customers and includes Agway\u2019s EnergyGuard\u00ae repair program. This valuable coverage comes with your commodity supply and provides around-the-clock peace-of-mind repair protection for your primary furnace or boiler in your home, 24 hours a day, 7 days a week.",
+          "monthly_fee": null,
+          "website_url": "http://www.agwayenergy.com/",
+          "signup_url": "http://www.agwayenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -1030,7 +1030,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-03T14:24:19.662872Z"
+      "last_fetched": "2026-12-04T08:51:19.482619Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1040,21 +1040,6 @@
       "sco_previous_rate": 0.68614,
       "sco_previous_date": "2026-08-31",
       "suppliers": [
-        {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.3906,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "bundle_required": true,
-          "service_area": null
-        },
         {
           "name": "Pennsylvania Gas & Electric",
           "rate": 0.409,
@@ -1068,6 +1053,21 @@
           "website_url": "https://shopping.pagande.com/cust/?PID=AFF825E5-2DA6-4175-AE46-826B3F6B7261&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=BC76A6A1-8260-47D7-9018-6709978A3894&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.pagande.com/cust/?PID=AFF825E5-2DA6-4175-AE46-826B3F6B7261&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=BC76A6A1-8260-47D7-9018-6709978A3894&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.412,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "bundle_required": true,
           "service_area": null
         },
         {
@@ -1506,6 +1506,21 @@
           "service_area": null
         },
         {
+          "name": "City Power & Gas PA",
+          "rate": 0.7516,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://enrollment.citypowerandgas.com/home",
+          "signup_url": "https://enrollment.citypowerandgas.com/home",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Frontier Utilities",
           "rate": 0.759,
           "rate_type": "Fixed",
@@ -1522,7 +1537,7 @@
         },
         {
           "name": "Agway Energy Services",
-          "rate": 0.769,
+          "rate": 0.789,
           "rate_type": "Variable",
           "rate_unit": "Ccf",
           "term_months": null,
@@ -1547,21 +1562,6 @@
           "monthly_fee": 5.95,
           "website_url": "https://www.yepenergy.com/pa/index.aspx",
           "signup_url": "https://www.yepenergy.com/pa/index.aspx",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "City Power & Gas PA",
-          "rate": 0.81,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "https://enrollment.citypowerandgas.com/home",
-          "signup_url": "https://enrollment.citypowerandgas.com/home",
           "bundle_required": false,
           "service_area": null
         },
@@ -1660,7 +1660,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 41,
-      "last_fetched": "2026-12-03T14:24:20.211007Z"
+      "last_fetched": "2026-12-04T08:51:19.925151Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -2091,21 +2091,6 @@
           "service_area": null
         },
         {
-          "name": "Agway Energy Services",
-          "rate": 6.49,
-          "rate_type": "Variable",
-          "rate_unit": "Mcf",
-          "term_months": null,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "To help you make the most informed decision, this rate reflects our current variable rate for newly enrolled customers and includes Agway\u2019s EnergyGuard\u00ae repair program. This valuable coverage comes with your commodity supply and provides around-the-clock peace-of-mind repair protection for your primary furnace or boiler in your home, 24 hours a day, 7 days a week.",
-          "monthly_fee": null,
-          "website_url": "http://www.agwayenergy.com/",
-          "signup_url": "http://www.agwayenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "IGS Energy",
           "rate": 6.49,
           "rate_type": "Fixed",
@@ -2117,6 +2102,21 @@
           "monthly_fee": null,
           "website_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
           "signup_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Agway Energy Services",
+          "rate": 6.69,
+          "rate_type": "Variable",
+          "rate_unit": "Mcf",
+          "term_months": null,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "To help you make the most informed decision, this rate reflects our current variable rate for newly enrolled customers and includes Agway\u2019s EnergyGuard\u00ae repair program. This valuable coverage comes with your commodity supply and provides around-the-clock peace-of-mind repair protection for your primary furnace or boiler in your home, 24 hours a day, 7 days a week.",
+          "monthly_fee": null,
+          "website_url": "http://www.agwayenergy.com/",
+          "signup_url": "http://www.agwayenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2153,7 +2153,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-03T14:24:20.608618Z"
+      "last_fetched": "2026-12-04T08:51:20.232869Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2195,7 +2195,7 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.609,
+          "rate": 0.629,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -2299,6 +2299,21 @@
           "service_area": null
         },
         {
+          "name": "City Power & Gas PA",
+          "rate": 0.7873,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://enrollment.citypowerandgas.com/home",
+          "signup_url": "https://enrollment.citypowerandgas.com/home",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Eligo Energy PA LLC",
           "rate": 0.799,
           "rate_type": "Fixed",
@@ -2310,21 +2325,6 @@
           "monthly_fee": null,
           "website_url": "https://www.eligoenergy.com/signup/standard_residential_gas?lead[partner_code]=12m_rate_board&utm_medium=rateboards&utm_source=pagasswitch&utm_term=12&utm_campaign=pgw_gas_pa",
           "signup_url": "https://www.eligoenergy.com/signup/standard_residential_gas?lead[partner_code]=12m_rate_board&utm_medium=rateboards&utm_source=pagasswitch&utm_term=12&utm_campaign=pgw_gas_pa",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "City Power & Gas PA",
-          "rate": 0.8287,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "https://enrollment.citypowerandgas.com/home",
-          "signup_url": "https://enrollment.citypowerandgas.com/home",
           "bundle_required": false,
           "service_area": null
         },
@@ -2391,7 +2391,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 15,
-      "last_fetched": "2026-12-03T14:24:20.919230Z"
+      "last_fetched": "2026-12-04T08:51:20.470418Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2822,6 +2822,21 @@
           "service_area": null
         },
         {
+          "name": "City Power & Gas PA",
+          "rate": 0.8599,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://enrollment.citypowerandgas.com/home",
+          "signup_url": "https://enrollment.citypowerandgas.com/home",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "WGL Energy Services",
           "rate": 0.864,
           "rate_type": "Fixed",
@@ -2833,21 +2848,6 @@
           "monthly_fee": null,
           "website_url": "https://www.wglenergy.com/",
           "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "City Power & Gas PA",
-          "rate": 0.8827,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "https://enrollment.citypowerandgas.com/home",
-          "signup_url": "https://enrollment.citypowerandgas.com/home",
           "bundle_required": false,
           "service_area": null
         },
@@ -2914,7 +2914,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 34,
-      "last_fetched": "2026-12-03T14:24:21.284412Z"
+      "last_fetched": "2026-12-04T08:51:20.777755Z"
     }
   }
 }
