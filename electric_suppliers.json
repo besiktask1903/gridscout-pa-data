@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T03:18:34.955327Z",
+  "last_updated": "2026-12-05T19:49:56.630055Z",
   "utilities": {
     "peco_electric": {
       "name": "PECO Energy",
@@ -402,7 +402,7 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.1114,
+          "rate": 0.1111,
           "rate_type": "Fixed",
           "rate_unit": "kWh",
           "term_months": 12,
@@ -2378,7 +2378,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 139,
-      "last_fetched": "2026-12-05T03:18:31.182391Z"
+      "last_fetched": "2026-12-05T19:49:54.049940Z"
     },
     "ppl_electric": {
       "name": "PPL Electric Utilities",
@@ -2457,23 +2457,6 @@
           "service_area": null
         },
         {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.1146,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "$120.00",
-          "introductory": "No",
-          "promotional_details": "Santanna's Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Santanna customers get rewarded \u2014 enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PPLPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
-          "signup_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PPLPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
-          "phone": "866-752-1907",
-          "renewable": "No",
-          "bundle_required": true,
-          "service_area": null
-        },
-        {
           "name": "Cirro Energy",
           "rate": 0.117,
           "rate_type": "Variable",
@@ -2505,6 +2488,23 @@
           "phone": "800-380-9261",
           "renewable": "Yes",
           "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.1192,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "$120.00",
+          "introductory": "No",
+          "promotional_details": "Santanna's Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Santanna customers get rewarded \u2014 enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PPLPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
+          "signup_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PPLPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
+          "phone": "866-752-1907",
+          "renewable": "No",
+          "bundle_required": true,
           "service_area": null
         },
         {
@@ -4808,7 +4808,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 142,
-      "last_fetched": "2026-12-05T03:18:31.865763Z"
+      "last_fetched": "2026-12-05T19:49:54.518229Z"
     },
     "duquesne_light": {
       "name": "Duquesne Light",
@@ -4884,23 +4884,6 @@
           "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.1273,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Santanna's Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Santanna customers get rewarded \u2014 enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_DUQPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
-          "signup_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_DUQPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
-          "phone": "866-752-1907",
-          "renewable": "No",
-          "bundle_required": true,
           "service_area": null
         },
         {
@@ -5020,6 +5003,23 @@
           "phone": "844-275-4022",
           "renewable": "Yes",
           "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.1346,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Santanna's Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Santanna customers get rewarded \u2014 enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_DUQPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
+          "signup_url": "https://santannaenergyservices.com/aaa-energy-offers/?utm_source=papowerswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_DUQPAE&strategyGuid=e612f125-0f4b-43f2-b23b-dc2bdd9fc3ea",
+          "phone": "866-752-1907",
+          "renewable": "No",
+          "bundle_required": true,
           "service_area": null
         },
         {
@@ -6966,7 +6966,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 126,
-      "last_fetched": "2026-12-05T03:18:32.515468Z"
+      "last_fetched": "2026-12-05T19:49:54.977272Z"
     },
     "met_ed": {
       "name": "Met-Ed",
@@ -9106,7 +9106,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 125,
-      "last_fetched": "2026-12-05T03:18:33.090079Z"
+      "last_fetched": "2026-12-05T19:49:55.465687Z"
     },
     "penelec": {
       "name": "Penelec",
@@ -11246,7 +11246,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 125,
-      "last_fetched": "2026-12-05T03:18:33.718417Z"
+      "last_fetched": "2026-12-05T19:49:55.856414Z"
     },
     "penn_power": {
       "name": "Penn Power",
@@ -13080,7 +13080,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 107,
-      "last_fetched": "2026-12-05T03:18:34.277200Z"
+      "last_fetched": "2026-12-05T19:49:56.255191Z"
     },
     "west_penn_power": {
       "name": "West Penn Power",
@@ -15152,7 +15152,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 121,
-      "last_fetched": "2026-12-05T03:18:34.955125Z"
+      "last_fetched": "2026-12-05T19:49:56.629844Z"
     }
   }
 }
