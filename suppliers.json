@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T03:08:55.812091Z",
+  "last_updated": "2026-12-15T09:25:00.013993Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -145,21 +145,6 @@
           "service_area": null
         },
         {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.379,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "bundle_required": true,
-          "service_area": null
-        },
-        {
           "name": "CleanSky Energy",
           "rate": 0.399,
           "rate_type": "Fixed",
@@ -232,6 +217,21 @@
           "website_url": "https://shopping.energyharbor.com/cust/?PID=0E751E6A-6A67-469A-916D-DEC330306279&UID=9FE020A0-C737-487F-A2FE-FD67B60CE3E6&OID=952E60D8-DEFE-4BB6-9EEB-4FB7B08432C3&RFID=PAPS&PUC=1&STATE=PA&SN=EH&CT=G&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.energyharbor.com/cust/?PID=0E751E6A-6A67-469A-916D-DEC330306279&UID=9FE020A0-C737-487F-A2FE-FD67B60CE3E6&OID=952E60D8-DEFE-4BB6-9EEB-4FB7B08432C3&RFID=PAPS&PUC=1&STATE=PA&SN=EH&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.409,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_CPAPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "bundle_required": true,
           "service_area": null
         },
         {
@@ -310,6 +310,21 @@
           "service_area": null
         },
         {
+          "name": "Constellation Energy",
+          "rate": 0.455,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
+          "early_termination_fee": "$150",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "http://www.constellation.com/rateboard",
+          "signup_url": "http://www.constellation.com/rateboard",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "American Power and Gas of Pennsylvania LLC",
           "rate": 0.469,
           "rate_type": "Variable",
@@ -321,21 +336,6 @@
           "monthly_fee": null,
           "website_url": "https://www.americanpowerandgas.com/",
           "signup_url": "https://www.americanpowerandgas.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Constellation Energy",
-          "rate": 0.479,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "$150",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "http://www.constellation.com/rateboard",
-          "signup_url": "http://www.constellation.com/rateboard",
           "bundle_required": false,
           "service_area": null
         },
@@ -717,7 +717,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 47,
-      "last_fetched": "2026-12-14T03:08:54.342142Z"
+      "last_fetched": "2026-12-15T09:24:58.583991Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1030,7 +1030,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-14T03:08:54.596747Z"
+      "last_fetched": "2026-12-15T09:24:58.836576Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1040,6 +1040,21 @@
       "sco_previous_rate": 0.65045,
       "sco_previous_date": "2026-11-30",
       "suppliers": [
+        {
+          "name": "AAA Energy by Santanna",
+          "rate": 0.4079,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
+          "monthly_fee": null,
+          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
+          "bundle_required": true,
+          "service_area": null
+        },
         {
           "name": "Pennsylvania Gas & Electric",
           "rate": 0.409,
@@ -1068,21 +1083,6 @@
           "website_url": "https://shopping.pagande.com/cust/?PID=585B535C-0E4F-4E7A-A590-42A4F090E931&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=85133B5B-F023-4F02-965C-8DCB69ABC282&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.pagande.com/cust/?PID=585B535C-0E4F-4E7A-A590-42A4F090E931&UID=83B43D96-F667-4826-973B-203271BBF89A&OID=85133B5B-F023-4F02-965C-8DCB69ABC282&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=G&PromoCode=RATEBOARD",
           "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "AAA Energy by Santanna",
-          "rate": 0.423,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Santanna\u2019s Competitive Fixed Price for initial term duration of 12 months. New customers only. A 'new customer' is an energy consumer that has never been enrolled with Santanna or has not been enrolled with Santanna for over 12 months from today's date. Santanna uses a customer's address to make this determination. Requires enrollment in both gas and electric service. Enter gift card and tech giveaways with Santanna Rewards!",
-          "monthly_fee": null,
-          "website_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "signup_url": "https://santannaenergyservices.com/offers/?utm_source=pagasswitch.com&utm_medium=referral&utm_campaign=FIX_12M_T1_PECPAG&strategyGuid=30ce3c13-a301-46a6-82fe-22c7a16589d3",
-          "bundle_required": true,
           "service_area": null
         },
         {
@@ -1277,21 +1277,6 @@
           "monthly_fee": null,
           "website_url": "https://enroll.atlanticenergyco.com/?promoCode=paswitchgas",
           "signup_url": "https://enroll.atlanticenergyco.com/?promoCode=paswitchgas",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Green Mountain Energy",
-          "rate": 0.58,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": 3,
-          "early_termination_fee": "No",
-          "introductory": "Yes",
-          "promotional_details": "Includes 100% carbon-offset natural gas supply. Visit the site to learn more; call 844-460-0314 for details and to enroll. This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.greenmountainenergy.com/northeast/home-energy-solutions/products/?gasSlug=peco_gas&state=pa",
-          "signup_url": "https://shop.greenmountainenergy.com/northeast/home-energy-solutions/products/?gasSlug=peco_gas&state=pa",
           "bundle_required": false,
           "service_area": null
         },
@@ -1659,8 +1644,8 @@
       "unlimited_suppliers": [
         "AAA Energy by Santanna"
       ],
-      "count": 41,
-      "last_fetched": "2026-12-14T03:08:55.004183Z"
+      "count": 40,
+      "last_fetched": "2026-12-15T09:24:59.207678Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -2153,7 +2138,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-14T03:08:55.307513Z"
+      "last_fetched": "2026-12-15T09:24:59.530323Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2195,7 +2180,7 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.609,
+          "rate": 0.599,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -2280,21 +2265,6 @@
           "monthly_fee": null,
           "website_url": "https://www.pennsylvaniaenergy.com/list-plans/?rateClassCode=01&ldcCode=PGW",
           "signup_url": "https://www.pennsylvaniaenergy.com/list-plans/?rateClassCode=01&ldcCode=PGW",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Green Mountain Energy",
-          "rate": 0.73,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": 3,
-          "early_termination_fee": "No",
-          "introductory": "Yes",
-          "promotional_details": "Includes 100% carbon-offset natural gas supply. Visit the site to learn more; call 844-460-0314 for details and to enroll. This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.greenmountainenergy.com/northeast/home-energy-solutions/products/?gasSlug=pgw&state=pa",
-          "signup_url": "https://shop.greenmountainenergy.com/northeast/home-energy-solutions/products/?gasSlug=pgw&state=pa",
           "bundle_required": false,
           "service_area": null
         },
@@ -2390,8 +2360,8 @@
         }
       ],
       "unlimited_suppliers": [],
-      "count": 15,
-      "last_fetched": "2026-12-14T03:08:55.541969Z"
+      "count": 14,
+      "last_fetched": "2026-12-15T09:24:59.757907Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2762,21 +2732,6 @@
           "service_area": null
         },
         {
-          "name": "Green Mountain Energy",
-          "rate": 0.77,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": 3,
-          "early_termination_fee": "No",
-          "introductory": "Yes",
-          "promotional_details": "Includes 100% carbon-offset natural gas supply. Visit the site to learn more; call 844-460-0314 for details and to enroll. This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.greenmountainenergy.com/northeast/home-energy-solutions/products/?gasSlug=ugig&state=pa",
-          "signup_url": "https://shop.greenmountainenergy.com/northeast/home-energy-solutions/products/?gasSlug=ugig&state=pa",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "WGL Energy Services",
           "rate": 0.774,
           "rate_type": "Variable",
@@ -2913,8 +2868,8 @@
         }
       ],
       "unlimited_suppliers": [],
-      "count": 34,
-      "last_fetched": "2026-12-14T03:08:55.811908Z"
+      "count": 33,
+      "last_fetched": "2026-12-15T09:25:00.013846Z"
     }
   }
 }
