@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T09:25:00.013993Z",
+  "last_updated": "2026-12-16T05:31:49.646733Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -236,7 +236,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 0.422,
+          "rate": 0.425,
           "rate_type": "Fixed",
           "rate_unit": "therm",
           "term_months": 12,
@@ -325,6 +325,21 @@
           "service_area": null
         },
         {
+          "name": "WGL Energy Services",
+          "rate": 0.464,
+          "rate_type": "Variable",
+          "rate_unit": "therm",
+          "term_months": null,
+          "early_termination_fee": "To cancel, write us or call: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "American Power and Gas of Pennsylvania LLC",
           "rate": 0.469,
           "rate_type": "Variable",
@@ -355,6 +370,21 @@
           "service_area": null
         },
         {
+          "name": "Shipley Energy",
+          "rate": 0.479,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Shopping for Natural Gas Supply just got EASY! No monthly fee, no cancellation fee, and best of all a LOW fixed price to take control of your energy costs. Lock in this low fixed rate today! Plus earn 3% REWARDS with Shipley Energy's Rewards Program. For New Customers Only.",
+          "monthly_fee": null,
+          "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
+          "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Verde Energy USA Pennsylvania LLC",
           "rate": 0.489,
           "rate_type": "Fixed",
@@ -366,21 +396,6 @@
           "monthly_fee": null,
           "website_url": "https://www.verdeenergy.com/",
           "signup_url": "https://www.verdeenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 0.49,
-          "rate_type": "Variable",
-          "rate_unit": "therm",
-          "term_months": null,
-          "early_termination_fee": "To cancel, write us or call: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -456,21 +471,6 @@
           "monthly_fee": null,
           "website_url": "https://justenergy.com/paswitch/",
           "signup_url": "https://justenergy.com/paswitch/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Shipley Energy",
-          "rate": 0.499,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Shopping for Natural Gas Supply just got EASY! No monthly fee, no cancellation fee, and best of all a LOW fixed price to take control of your energy costs. Lock in this low fixed rate today! Plus earn 3% REWARDS with Shipley Energy's Rewards Program. For New Customers Only.",
-          "monthly_fee": null,
-          "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
-          "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
           "bundle_required": false,
           "service_area": null
         },
@@ -561,21 +561,6 @@
           "monthly_fee": null,
           "website_url": "https://www.verdeenergy.com/",
           "signup_url": "https://www.verdeenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Direct Energy",
-          "rate": 0.559,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Direct Energy gives you price stability with excellent fixed-rate gas plans.  Check out our current plan for 12 months. To sign up call us at 1-888-548-7540.This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
-          "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=12&msid=720",
           "bundle_required": false,
           "service_area": null
         },
@@ -716,8 +701,8 @@
         }
       ],
       "unlimited_suppliers": [],
-      "count": 47,
-      "last_fetched": "2026-12-15T09:24:58.583991Z"
+      "count": 46,
+      "last_fetched": "2026-12-16T05:31:48.632133Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -848,6 +833,21 @@
           "service_area": null
         },
         {
+          "name": "WGL Energy Services",
+          "rate": 0.611,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 36,
+          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Ambit Energy",
           "rate": 0.6122,
           "rate_type": "Fixed",
@@ -864,7 +864,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 0.631,
+          "rate": 0.616,
           "rate_type": "Variable",
           "rate_unit": "Ccf",
           "term_months": null,
@@ -879,40 +879,10 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 0.633,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 36,
-          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 0.644,
+          "rate": 0.637,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 24,
-          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 0.655,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
           "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
           "introductory": "No",
           "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
@@ -934,6 +904,21 @@
           "monthly_fee": null,
           "website_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
           "signup_url": "https://igs.com/signup/?campaignCode=Web_Aggregator&utm_campaign=referral-pagasswitch-general&utm_source=%20pagasswitch&utm_medium=referral",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "WGL Energy Services",
+          "rate": 0.659,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -1030,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-15T09:24:58.836576Z"
+      "last_fetched": "2026-12-16T05:31:48.819297Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1236,6 +1221,21 @@
           "service_area": null
         },
         {
+          "name": "WGL Energy Services",
+          "rate": 0.576,
+          "rate_type": "Variable",
+          "rate_unit": "Ccf",
+          "term_months": null,
+          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Direct Energy",
           "rate": 0.579,
           "rate_type": "Fixed",
@@ -1356,21 +1356,6 @@
           "service_area": null
         },
         {
-          "name": "WGL Energy Services",
-          "rate": 0.611,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": null,
-          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "American Electric Rates",
           "rate": 0.62,
           "rate_type": "Fixed",
@@ -1447,7 +1432,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 0.703,
+          "rate": 0.725,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1645,7 +1630,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 40,
-      "last_fetched": "2026-12-15T09:24:59.207678Z"
+      "last_fetched": "2026-12-16T05:31:49.164751Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -1807,7 +1792,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 4.281,
+          "rate": 4.292,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 12,
@@ -1822,7 +1807,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 4.281,
+          "rate": 4.292,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 12,
@@ -1911,6 +1896,36 @@
           "service_area": null
         },
         {
+          "name": "WGL Energy Services",
+          "rate": 4.717,
+          "rate_type": "Variable",
+          "rate_unit": "Mcf",
+          "term_months": null,
+          "early_termination_fee": "To cancel, write us or call: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "WGL Energy Services",
+          "rate": 4.717,
+          "rate_type": "Variable",
+          "rate_unit": "Mcf",
+          "term_months": null,
+          "early_termination_fee": "To cancel, write us or call: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Symmetry Energy Solutions LLC",
           "rate": 4.75,
           "rate_type": "Fixed",
@@ -1942,7 +1957,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 4.917,
+          "rate": 4.939,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 24,
@@ -1957,7 +1972,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 4.917,
+          "rate": 4.939,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 24,
@@ -1987,37 +2002,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 4.992,
-          "rate_type": "Variable",
-          "rate_unit": "Mcf",
-          "term_months": null,
-          "early_termination_fee": "To cancel, write us or call: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 4.992,
-          "rate_type": "Variable",
-          "rate_unit": "Mcf",
-          "term_months": null,
-          "early_termination_fee": "To cancel, write us or call: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 5.115,
+          "rate": 5.005,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 36,
@@ -2032,7 +2017,7 @@
         },
         {
           "name": "WGL Energy Services",
-          "rate": 5.115,
+          "rate": 5.005,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 36,
@@ -2138,7 +2123,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-15T09:24:59.530323Z"
+      "last_fetched": "2026-12-16T05:31:49.334748Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2209,6 +2194,21 @@
           "service_area": null
         },
         {
+          "name": "Shipley Energy",
+          "rate": 0.649,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Shopping for Natural Gas Supply just got EASY! No monthly fee, no cancellation fee, and best of all a LOW fixed price to take control of your energy costs. Lock in this low fixed rate today! Plus earn 3% REWARDS with Shipley Energy's Rewards Program. For New Customers Only.",
+          "monthly_fee": null,
+          "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
+          "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "CleanSky Energy",
           "rate": 0.65,
           "rate_type": "Fixed",
@@ -2220,21 +2220,6 @@
           "monthly_fee": null,
           "website_url": "https://enroll.cleanskyenergy.com/NE_Home/index?ProductCode=RN00017319&Term=24&Promo=PAPOWER",
           "signup_url": "https://enroll.cleanskyenergy.com/NE_Home/index?ProductCode=RN00017319&Term=24&Promo=PAPOWER",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Shipley Energy",
-          "rate": 0.669,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Shopping for Natural Gas Supply just got EASY! No monthly fee, no cancellation fee, and best of all a LOW fixed price to take control of your energy costs. Lock in this low fixed rate today! Plus earn 3% REWARDS with Shipley Energy's Rewards Program. For New Customers Only.",
-          "monthly_fee": null,
-          "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
-          "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
           "bundle_required": false,
           "service_area": null
         },
@@ -2361,7 +2346,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 14,
-      "last_fetched": "2026-12-15T09:24:59.757907Z"
+      "last_fetched": "2026-12-16T05:31:49.480452Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2402,21 +2387,6 @@
           "service_area": null
         },
         {
-          "name": "Shipley Energy",
-          "rate": 0.589,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Shopping for Natural Gas Supply just got EASY! No monthly fee, no cancellation fee, and best of all a LOW fixed price to take control of your energy costs. Lock in this low fixed rate today! Plus earn 3% REWARDS with Shipley Energy's Rewards Program. For New Customers Only.",
-          "monthly_fee": null,
-          "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
-          "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "CleanSky Energy",
           "rate": 0.63,
           "rate_type": "Fixed",
@@ -2428,6 +2398,21 @@
           "monthly_fee": null,
           "website_url": "https://enroll.cleanskyenergy.com/NE_Home/CustomerDetails?productCode=RN00017336&promo=PAPOWER",
           "signup_url": "https://enroll.cleanskyenergy.com/NE_Home/CustomerDetails?productCode=RN00017336&promo=PAPOWER",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Shipley Energy",
+          "rate": 0.639,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Shopping for Natural Gas Supply just got EASY! No monthly fee, no cancellation fee, and best of all a LOW fixed price to take control of your energy costs. Lock in this low fixed rate today! Plus earn 3% REWARDS with Shipley Energy's Rewards Program. For New Customers Only.",
+          "monthly_fee": null,
+          "website_url": "https://www.shipleyenergy.com/enrollment?product=ng",
+          "signup_url": "https://www.shipleyenergy.com/enrollment?product=ng",
           "bundle_required": false,
           "service_area": null
         },
@@ -2567,6 +2552,21 @@
           "service_area": null
         },
         {
+          "name": "UGI EnergyLink",
+          "rate": 0.69,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 18,
+          "early_termination_fee": "$75.00",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://ugienergylink.com/home-energy/",
+          "signup_url": "https://ugienergylink.com/home-energy/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "American Electric Rates",
           "rate": 0.69,
           "rate_type": "Variable",
@@ -2623,6 +2623,21 @@
           "monthly_fee": null,
           "website_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
           "signup_url": "https://shop.directenergy.com/usn/gas-state-fixed?msid=720",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "WGL Energy Services",
+          "rate": 0.727,
+          "rate_type": "Variable",
+          "rate_unit": "Ccf",
+          "term_months": null,
+          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2702,51 +2717,6 @@
           "service_area": null
         },
         {
-          "name": "UGI EnergyLink",
-          "rate": 0.767,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 18,
-          "early_termination_fee": "$75.00",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "https://ugienergylink.com/home-energy/",
-          "signup_url": "https://ugienergylink.com/home-energy/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "UGI EnergyLink",
-          "rate": 0.767,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": 18,
-          "early_termination_fee": "No",
-          "introductory": "Yes",
-          "promotional_details": null,
-          "monthly_fee": 0.0,
-          "website_url": "https://ugienergylink.com/home-energy/",
-          "signup_url": "https://ugienergylink.com/home-energy/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 0.774,
-          "rate_type": "Variable",
-          "rate_unit": "Ccf",
-          "term_months": null,
-          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "Direct Energy",
           "rate": 0.779,
           "rate_type": "Fixed",
@@ -2758,6 +2728,21 @@
           "monthly_fee": null,
           "website_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
           "signup_url": "https://shop.directenergy.com/usn/gas-live-brighter?term=18&msid=720",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "WGL Energy Services",
+          "rate": 0.843,
+          "rate_type": "Fixed",
+          "rate_unit": "Ccf",
+          "term_months": 12,
+          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
+          "introductory": "No",
+          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
+          "monthly_fee": null,
+          "website_url": "https://www.wglenergy.com/",
+          "signup_url": "https://www.wglenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2788,21 +2773,6 @@
           "monthly_fee": null,
           "website_url": "https://enrollment.citypowerandgas.com/home",
           "signup_url": "https://enrollment.citypowerandgas.com/home",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "WGL Energy Services",
-          "rate": 0.864,
-          "rate_type": "Fixed",
-          "rate_unit": "Ccf",
-          "term_months": 12,
-          "early_termination_fee": "To cancel, write or call us: 1-844-427-5945. If you cancel, you may be subject to a fee. Learn more: www.wglenergy.com",
-          "introductory": "No",
-          "promotional_details": "As a WGL Energy customer, you'll get 50 Reward Dollars every month that you can use to save in over 500,000 ways!",
-          "monthly_fee": null,
-          "website_url": "https://www.wglenergy.com/",
-          "signup_url": "https://www.wglenergy.com/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2868,8 +2838,8 @@
         }
       ],
       "unlimited_suppliers": [],
-      "count": 33,
-      "last_fetched": "2026-12-15T09:25:00.013846Z"
+      "count": 32,
+      "last_fetched": "2026-12-16T05:31:49.646569Z"
     }
   }
 }
