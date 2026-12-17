@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:44:41.805748Z",
+  "last_updated": "2026-12-17T02:01:13.887760Z",
   "utilities": {
     "peco_electric": {
       "name": "PECO Energy",
@@ -90,6 +90,23 @@
           "website_url": "https://enroll.atlanticenergyco.com/?promoCode=PASWITCH",
           "signup_url": "https://enroll.atlanticenergyco.com/?promoCode=PASWITCH",
           "phone": "800-917-9133",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Town Square Energy",
+          "rate": 0.1027,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "12 monthly bill cycles fixed at 10.27 cents/kWh. See full terms in terms of service.",
+          "monthly_fee": 14.95,
+          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=51107&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PECO&utm_content=997",
+          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=51107&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PECO&utm_content=997",
+          "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -498,23 +515,6 @@
           "website_url": "https://www.aepenergy.com/acquisition/campaign/offers/?cc=papower-peco&utm_source=papower&utm_medium=shopping&utm_campaign=peco_12",
           "signup_url": "https://www.aepenergy.com/acquisition/campaign/offers/?cc=papower-peco&utm_source=papower&utm_medium=shopping&utm_campaign=peco_12",
           "phone": "1-877-648-1923",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Town Square Energy",
-          "rate": 0.1117,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "12 monthly bill cycles fixed at 11.17 cents/kWh. See full terms in terms of service.",
-          "monthly_fee": 14.95,
-          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=50694&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PECO&utm_content=997",
-          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=50694&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PECO&utm_content=997",
-          "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -2395,7 +2395,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 140,
-      "last_fetched": "2026-12-16T20:44:35.440275Z"
+      "last_fetched": "2026-12-17T02:01:10.152913Z"
     },
     "ppl_electric": {
       "name": "PPL Electric Utilities",
@@ -2440,6 +2440,23 @@
           "service_area": null
         },
         {
+          "name": "Cirro Energy",
+          "rate": 0.11,
+          "rate_type": "Variable",
+          "rate_unit": "kWh",
+          "term_months": 3,
+          "early_termination_fee": "No",
+          "introductory": "Yes",
+          "promotional_details": "Choose the Smart Flex PS 3 plan to lock in a fixed electricity rate for 3 months and take control of your electricity bill.  This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://secure.cirroenergy.com/landing/shop/",
+          "signup_url": "https://secure.cirroenergy.com/landing/shop/",
+          "phone": "844-845-6151",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "American Power & Gas of Pennsylvania LLC",
           "rate": 0.1129,
           "rate_type": "Fixed",
@@ -2469,23 +2486,6 @@
           "website_url": "https://shopping.publicpowercompany.com/cust/?PID=0E31C633-BB6F-45FD-B2D7-656068D9F3E1&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=5F5D6925-D85E-428F-846E-79BCF7446315&RFID=PAPS&PUC=1&STATE=PA&SN=PP&CT=E&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.publicpowercompany.com/cust/?PID=0E31C633-BB6F-45FD-B2D7-656068D9F3E1&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=5F5D6925-D85E-428F-846E-79BCF7446315&RFID=PAPS&PUC=1&STATE=PA&SN=PP&CT=E&PromoCode=RATEBOARD",
           "phone": "888-354-4415",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Cirro Energy",
-          "rate": 0.117,
-          "rate_type": "Variable",
-          "rate_unit": "kWh",
-          "term_months": 3,
-          "early_termination_fee": "No",
-          "introductory": "Yes",
-          "promotional_details": "Choose the Smart Flex PS 3 plan to lock in a fixed electricity rate for 3 months and take control of your electricity bill.  This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://secure.cirroenergy.com/landing/shop/",
-          "signup_url": "https://secure.cirroenergy.com/landing/shop/",
-          "phone": "844-845-6151",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -2525,6 +2525,23 @@
           "service_area": null
         },
         {
+          "name": "Town Square Energy",
+          "rate": 0.1197,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "12 monthly bill cycles fixed at 11.97 cents/kWh. See full terms in terms of service.",
+          "monthly_fee": 14.95,
+          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=51108&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PPL&utm_content=1217",
+          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=51108&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PPL&utm_content=1217",
+          "phone": "8774300093",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Public Power, LLC",
           "rate": 0.1199,
           "rate_type": "Fixed",
@@ -2554,23 +2571,6 @@
           "website_url": null,
           "signup_url": null,
           "phone": "888-865-3402",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Town Square Energy",
-          "rate": 0.1237,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "12 monthly bill cycles fixed at 12.37 cents/kWh. See full terms in terms of service.",
-          "monthly_fee": 14.95,
-          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=50696&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PPL&utm_content=1217",
-          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=50696&utm_source=PAPOWER&utm_medium=Site&utm_campaign=PPL&utm_content=1217",
-          "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -2741,6 +2741,23 @@
           "website_url": "https://shopping.dynegy.com/cust/?PID=936FBD30-FA21-419D-8B25-AB6D5B68517D&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=DED266FA-D9E3-44C8-9C09-C33D81C041A2&RFID=PAPS&PUC=1&STATE=PA&SN=DYN&CT=E&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.dynegy.com/cust/?PID=936FBD30-FA21-419D-8B25-AB6D5B68517D&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=DED266FA-D9E3-44C8-9C09-C33D81C041A2&RFID=PAPS&PUC=1&STATE=PA&SN=DYN&CT=E&PromoCode=RATEBOARD",
           "phone": "833-223-0914",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Powervine Energy",
+          "rate": 0.1269,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "NO monthly fees, NO sign-up fees, NO cancellation fees.  Freedom Secure, one of Powervine's Pennsylvania flagship products, is available in 3, 6 and 12 month terms with rate discounts for paperless billing.",
+          "monthly_fee": null,
+          "website_url": "https://products.powervineenergy.com/?source=POW002",
+          "signup_url": "https://products.powervineenergy.com/?source=POW002",
+          "phone": "1-888-263-2806",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -3013,23 +3030,6 @@
           "website_url": "https://shopping.pagande.com/cust/?PID=FCA1588C-5770-4208-BE53-96E36694FBFE&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=7928E9AD-4DE7-442B-ADD3-BF06B0C7E917&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=E&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.pagande.com/cust/?PID=FCA1588C-5770-4208-BE53-96E36694FBFE&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=7928E9AD-4DE7-442B-ADD3-BF06B0C7E917&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=E&PromoCode=RATEBOARD",
           "phone": "866-706-7361",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Powervine Energy",
-          "rate": 0.1299,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "NO monthly fees, NO sign-up fees, NO cancellation fees.  Freedom Secure, one of Powervine's Pennsylvania flagship products, is available in 3, 6 and 12 month terms with rate discounts for paperless billing.",
-          "monthly_fee": null,
-          "website_url": "https://products.powervineenergy.com/?source=POW002",
-          "signup_url": "https://products.powervineenergy.com/?source=POW002",
-          "phone": "1-888-263-2806",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -4859,7 +4859,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 144,
-      "last_fetched": "2026-12-16T20:44:36.507435Z"
+      "last_fetched": "2026-12-17T02:01:10.787687Z"
     },
     "duquesne_light": {
       "name": "Duquesne Light",
@@ -5018,6 +5018,23 @@
           "website_url": "https://secure.0adversity.com/cart/enroll?plan_id=44823&market_id=176",
           "signup_url": "https://secure.0adversity.com/cart/enroll?plan_id=44823&market_id=176",
           "phone": null,
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Cirro Energy",
+          "rate": 0.1329,
+          "rate_type": "Variable",
+          "rate_unit": "kWh",
+          "term_months": 3,
+          "early_termination_fee": "No",
+          "introductory": "Yes",
+          "promotional_details": "Choose the Smart Flex PS 3 plan to lock in a fixed electricity rate for 3 months and take control of your electricity bill.  This plan is for new customers only who enroll via the Web.",
+          "monthly_fee": null,
+          "website_url": "https://secure.cirroenergy.com/landing/shop/",
+          "signup_url": "https://secure.cirroenergy.com/landing/shop/",
+          "phone": "844-845-6151",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -6179,23 +6196,6 @@
           "service_area": null
         },
         {
-          "name": "Cirro Energy",
-          "rate": 0.1579,
-          "rate_type": "Variable",
-          "rate_unit": "kWh",
-          "term_months": 3,
-          "early_termination_fee": "No",
-          "introductory": "Yes",
-          "promotional_details": "Choose the Smart Flex PS 3 plan to lock in a fixed electricity rate for 3 months and take control of your electricity bill.  This plan is for new customers only who enroll via the Web.",
-          "monthly_fee": null,
-          "website_url": "https://secure.cirroenergy.com/landing/shop/",
-          "signup_url": "https://secure.cirroenergy.com/landing/shop/",
-          "phone": "844-845-6151",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "Clearview Energy",
           "rate": 0.1579,
           "rate_type": "Fixed",
@@ -7051,7 +7051,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 128,
-      "last_fetched": "2026-12-16T20:44:37.400389Z"
+      "last_fetched": "2026-12-17T02:01:11.457203Z"
     },
     "met_ed": {
       "name": "Met-Ed",
@@ -7147,6 +7147,23 @@
           "service_area": null
         },
         {
+          "name": "Town Square Energy",
+          "rate": 0.1277,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "12 monthly bill cycles fixed at 12.77 cents/kWh. See full terms in terms of service.",
+          "monthly_fee": 14.95,
+          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=51106&utm_source=PAPOWER&utm_medium=Site&utm_campaign=MetEd&utm_content=1317",
+          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=51106&utm_source=PAPOWER&utm_medium=Site&utm_campaign=MetEd&utm_content=1317",
+          "phone": "8774300093",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Public Power, LLC",
           "rate": 0.1279,
           "rate_type": "Fixed",
@@ -7159,23 +7176,6 @@
           "website_url": "https://shopping.publicpowercompany.com/cust/?PID=189665AA-46B6-4F20-8B63-032A77B063F0&UID=9DDDDA86-EC72-4872-B5E3-1001AF37A546&OID=6FE4072B-AB89-4BF2-B46D-D3D377746173&RFID=PAPS&PUC=1&STATE=PA&SN=PP&CT=E&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.publicpowercompany.com/cust/?PID=189665AA-46B6-4F20-8B63-032A77B063F0&UID=9DDDDA86-EC72-4872-B5E3-1001AF37A546&OID=6FE4072B-AB89-4BF2-B46D-D3D377746173&RFID=PAPS&PUC=1&STATE=PA&SN=PP&CT=E&PromoCode=RATEBOARD",
           "phone": "888-354-4415",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Town Square Energy",
-          "rate": 0.1287,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "12 monthly bill cycles fixed at 12.87 cents/kWh. See full terms in terms of service.",
-          "monthly_fee": 14.95,
-          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=50693&utm_source=PAPOWER&utm_medium=Site&utm_campaign=MetEd&utm_content=1317",
-          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=50693&utm_source=PAPOWER&utm_medium=Site&utm_campaign=MetEd&utm_content=1317",
-          "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -9208,7 +9208,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 126,
-      "last_fetched": "2026-12-16T20:44:38.379417Z"
+      "last_fetched": "2026-12-17T02:01:12.110390Z"
     },
     "penelec": {
       "name": "Penelec",
@@ -11399,7 +11399,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 128,
-      "last_fetched": "2026-12-16T20:44:39.458100Z"
+      "last_fetched": "2026-12-17T02:01:12.720805Z"
     },
     "penn_power": {
       "name": "Penn Power",
@@ -11524,6 +11524,23 @@
           "website_url": null,
           "signup_url": null,
           "phone": "888-865-3402",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Town Square Energy",
+          "rate": 0.1297,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "12 monthly bill cycles fixed at 12.97 cents/kWh. See full terms in terms of service.",
+          "monthly_fee": 14.95,
+          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=51109&utm_source=PAPOWER&utm_medium=Site&utm_campaign=Penn&utm_content=897",
+          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=51109&utm_source=PAPOWER&utm_medium=Site&utm_campaign=Penn&utm_content=897",
+          "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -11660,23 +11677,6 @@
           "website_url": "https://polarispwr.com/enrollment/?src=rb",
           "signup_url": "https://polarispwr.com/enrollment/?src=rb",
           "phone": "866-362-9800",
-          "renewable": "No",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Town Square Energy",
-          "rate": 0.1307,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "12 monthly bill cycles fixed at 13.07 cents/kWh. See full terms in terms of service.",
-          "monthly_fee": 14.95,
-          "website_url": "https://townsquareenergy.com/rate-details/?r=1&product=50697&utm_source=PAPOWER&utm_medium=Site&utm_campaign=Penn&utm_content=897",
-          "signup_url": "https://townsquareenergy.com/rate-details/?r=1&product=50697&utm_source=PAPOWER&utm_medium=Site&utm_campaign=Penn&utm_content=897",
-          "phone": "8774300093",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -13233,7 +13233,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 107,
-      "last_fetched": "2026-12-16T20:44:40.779900Z"
+      "last_fetched": "2026-12-17T02:01:13.318250Z"
     },
     "west_penn_power": {
       "name": "West Penn Power",
@@ -15339,7 +15339,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 123,
-      "last_fetched": "2026-12-16T20:44:41.805548Z"
+      "last_fetched": "2026-12-17T02:01:13.887526Z"
     }
   }
 }
