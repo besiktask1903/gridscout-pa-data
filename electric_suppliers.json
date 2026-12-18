@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:45:07.034171Z",
+  "last_updated": "2026-12-18T01:11:15.541475Z",
   "utilities": {
     "peco_electric": {
       "name": "PECO Energy",
@@ -2378,7 +2378,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 139,
-      "last_fetched": "2026-12-17T21:45:03.874757Z"
+      "last_fetched": "2026-12-18T01:11:12.566299Z"
     },
     "ppl_electric": {
       "name": "PPL Electric Utilities",
@@ -4842,7 +4842,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 144,
-      "last_fetched": "2026-12-17T21:45:04.469337Z"
+      "last_fetched": "2026-12-18T01:11:13.088379Z"
     },
     "duquesne_light": {
       "name": "Duquesne Light",
@@ -7000,7 +7000,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 126,
-      "last_fetched": "2026-12-17T21:45:05.079200Z"
+      "last_fetched": "2026-12-18T01:11:13.594647Z"
     },
     "met_ed": {
       "name": "Met-Ed",
@@ -9140,7 +9140,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 125,
-      "last_fetched": "2026-12-17T21:45:05.661316Z"
+      "last_fetched": "2026-12-18T01:11:14.085923Z"
     },
     "penelec": {
       "name": "Penelec",
@@ -11314,7 +11314,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 127,
-      "last_fetched": "2026-12-17T21:45:06.133837Z"
+      "last_fetched": "2026-12-18T01:11:14.558519Z"
     },
     "penn_power": {
       "name": "Penn Power",
@@ -13131,7 +13131,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 106,
-      "last_fetched": "2026-12-17T21:45:06.605223Z"
+      "last_fetched": "2026-12-18T01:11:15.081688Z"
     },
     "west_penn_power": {
       "name": "West Penn Power",
@@ -13443,6 +13443,23 @@
           "website_url": "https://www.aepenergy.com/acquisition/campaign/offers/?cc=papower-wpp&utm_source=papower&utm_medium=shopping&utm_campaign=wpp_12",
           "signup_url": "https://www.aepenergy.com/acquisition/campaign/offers/?cc=papower-wpp&utm_source=papower&utm_medium=shopping&utm_campaign=wpp_12",
           "phone": "1-877-648-1923",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Achieve Energy Solutions LLC DBA EnergyPricing.com",
+          "rate": 0.1238,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 6,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Achieve Energy Solutions, LLC d/b/a EnergyPricing.com is a licensed electricity broker representing other suppliers.  Prices listed are subject to change without notice.   Final prices, terms and conditions will be reflected in supplier agreements.",
+          "monthly_fee": null,
+          "website_url": "https://energypricing.com/enrollmentrequest/?plan=114153",
+          "signup_url": "https://energypricing.com/enrollmentrequest/?plan=114153",
+          "phone": "1-800-225-3813",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -13924,6 +13941,23 @@
           "service_area": null
         },
         {
+          "name": "Achieve Energy Solutions LLC DBA EnergyPricing.com",
+          "rate": 0.1335,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Achieve Energy Solutions, LLC d/b/a EnergyPricing.com is a licensed electricity broker representing other suppliers.  Prices listed are subject to change without notice.   Final prices, terms and conditions will be reflected in supplier agreements.",
+          "monthly_fee": null,
+          "website_url": "https://energypricing.com/enrollmentrequest/?plan=142677",
+          "signup_url": "https://energypricing.com/enrollmentrequest/?plan=142677",
+          "phone": "1-800-225-3813",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Energy Harbor LLC",
           "rate": 0.1335,
           "rate_type": "Fixed",
@@ -14264,6 +14298,23 @@
           "service_area": null
         },
         {
+          "name": "Achieve Energy Solutions LLC DBA EnergyPricing.com",
+          "rate": 0.1378,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 18,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Achieve Energy Solutions, LLC d/b/a EnergyPricing.com is a licensed electricity broker representing other suppliers.  Prices listed are subject to change without notice.   Final prices, terms and conditions will be reflected in supplier agreements.",
+          "monthly_fee": null,
+          "website_url": "https://energypricing.com/enrollmentrequest/?plan=116952",
+          "signup_url": "https://energypricing.com/enrollmentrequest/?plan=116952",
+          "phone": "1-800-225-3813",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Direct Energy",
           "rate": 0.1379,
           "rate_type": "Fixed",
@@ -14514,6 +14565,40 @@
           "website_url": "https://enrollment.citypowerandgas.com/home",
           "signup_url": "https://enrollment.citypowerandgas.com/home",
           "phone": "1-877-518-9339",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Achieve Energy Solutions LLC DBA EnergyPricing.com",
+          "rate": 0.1428,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 24,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Achieve Energy Solutions, LLC d/b/a EnergyPricing.com is a licensed electricity broker representing other suppliers. Prices listed are subject to change without notice. Final prices, terms and conditions will be reflected in supplier agreements.",
+          "monthly_fee": null,
+          "website_url": "https://energypricing.com/enrollmentrequest/?plan=129439",
+          "signup_url": "https://energypricing.com/enrollmentrequest/?plan=129439",
+          "phone": "1-800-225-3813",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Achieve Energy Solutions LLC DBA EnergyPricing.com",
+          "rate": 0.1428,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 36,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Achieve Energy Solutions, LLC d/b/a EnergyPricing.com is a licensed electricity broker representing other suppliers.  Prices listed are subject to change without notice.   Final prices, terms and conditions will be reflected in supplier agreements.",
+          "monthly_fee": null,
+          "website_url": "https://energypricing.com/enrollmentrequest/?plan=117313",
+          "signup_url": "https://energypricing.com/enrollmentrequest/?plan=117313",
+          "phone": "1-800-225-3813",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -15134,8 +15219,8 @@
       "unlimited_suppliers": [
         "American Power & Gas of Pennsylvania LLC"
       ],
-      "count": 117,
-      "last_fetched": "2026-12-17T21:45:07.033963Z"
+      "count": 122,
+      "last_fetched": "2026-12-18T01:11:15.541233Z"
     }
   }
 }
