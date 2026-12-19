@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:32:52.548140Z",
+  "last_updated": "2026-12-19T00:59:58.213372Z",
   "utilities": {
     "peco_electric": {
       "name": "PECO Energy",
@@ -90,6 +90,23 @@
           "website_url": "https://enroll.atlanticenergyco.com/?promoCode=PASWITCH",
           "signup_url": "https://enroll.atlanticenergyco.com/?promoCode=PASWITCH",
           "phone": "800-917-9133",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Think Energy",
+          "rate": 0.102,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 9,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Environmental Donation Available. Contact Think for details.",
+          "monthly_fee": 19.95,
+          "website_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -226,6 +243,23 @@
           "website_url": "https://secure.0adversity.com/cart/enroll?plan_id=43030&market_id=178",
           "signup_url": "https://secure.0adversity.com/cart/enroll?plan_id=43030&market_id=178",
           "phone": null,
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Think Energy",
+          "rate": 0.107,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 6,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Environmental Donation Available. Contact Think for details.",
+          "monthly_fee": null,
+          "website_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -1676,6 +1710,23 @@
           "service_area": null
         },
         {
+          "name": "Think Energy",
+          "rate": 0.129,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
+          "monthly_fee": null,
+          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
+          "renewable": "Yes",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "AEP Energy",
           "rate": 0.1299,
           "rate_type": "Fixed",
@@ -2101,23 +2152,6 @@
           "service_area": null
         },
         {
-          "name": "Think Energy",
-          "rate": 0.143,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
-          "monthly_fee": null,
-          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "phone": "(833) 669 3080",
-          "renewable": "Yes",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "WGL Energy Services",
           "rate": 0.1447,
           "rate_type": "Fixed",
@@ -2377,8 +2411,8 @@
         "AAA Energy by Santanna",
         "American Power & Gas of Pennsylvania LLC"
       ],
-      "count": 139,
-      "last_fetched": "2026-12-18T21:32:47.928272Z"
+      "count": 141,
+      "last_fetched": "2026-12-19T00:59:55.112253Z"
     },
     "ppl_electric": {
       "name": "PPL Electric Utilities",
@@ -2503,6 +2537,23 @@
           "website_url": "https://shopping.pagande.com/cust/?PID=CEE9578A-67F8-4FCB-81C7-590CF9FBE30E&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=7928E9AD-4DE7-442B-ADD3-BF06B0C7E917&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=E&PromoCode=RATEBOARD",
           "signup_url": "https://shopping.pagande.com/cust/?PID=CEE9578A-67F8-4FCB-81C7-590CF9FBE30E&UID=B8216837-0D33-4881-8E28-70191357B5F4&OID=7928E9AD-4DE7-442B-ADD3-BF06B0C7E917&RFID=PAPS&PUC=1&STATE=PA&SN=USG&CT=E&PromoCode=RATEBOARD",
           "phone": "866-706-7361",
+          "renewable": "No",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Think Energy",
+          "rate": 0.119,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 9,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Environmental Donation Available. Contact Think for details.",
+          "monthly_fee": 19.95,
+          "website_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
           "renewable": "No",
           "bundle_required": false,
           "service_area": null
@@ -2657,6 +2708,23 @@
           "signup_url": "https://enroll.americanelectricrates.com/enrollment?productCode=19804",
           "phone": null,
           "renewable": "Yes",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Think Energy",
+          "rate": 0.125,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 6,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Environmental Donation Available. Contact Think for details.",
+          "monthly_fee": 9.95,
+          "website_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/pa/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
+          "renewable": "No",
           "bundle_required": false,
           "service_area": null
         },
@@ -4106,6 +4174,23 @@
           "service_area": null
         },
         {
+          "name": "Think Energy",
+          "rate": 0.144,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
+          "monthly_fee": null,
+          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
+          "renewable": "Yes",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "CleanSky Energy",
           "rate": 0.1449,
           "rate_type": "Fixed",
@@ -4480,23 +4565,6 @@
           "service_area": null
         },
         {
-          "name": "Think Energy",
-          "rate": 0.154,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
-          "monthly_fee": null,
-          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "phone": "(833) 669 3080",
-          "renewable": "Yes",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "WGL Energy Services",
           "rate": 0.1563,
           "rate_type": "Fixed",
@@ -4841,8 +4909,8 @@
         "AAA Energy by Santanna",
         "American Power & Gas of Pennsylvania LLC"
       ],
-      "count": 144,
-      "last_fetched": "2026-12-18T21:32:48.861753Z"
+      "count": 146,
+      "last_fetched": "2026-12-19T00:59:55.666679Z"
     },
     "duquesne_light": {
       "name": "Duquesne Light",
@@ -6843,7 +6911,7 @@
         },
         {
           "name": "Think Energy",
-          "rate": 0.182,
+          "rate": 0.179,
           "rate_type": "Fixed",
           "rate_unit": "kWh",
           "term_months": 12,
@@ -7000,7 +7068,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 126,
-      "last_fetched": "2026-12-18T21:32:49.651409Z"
+      "last_fetched": "2026-12-19T00:59:56.148957Z"
     },
     "met_ed": {
       "name": "Met-Ed",
@@ -8949,6 +9017,23 @@
           "service_area": null
         },
         {
+          "name": "Think Energy",
+          "rate": 0.164,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
+          "monthly_fee": null,
+          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
+          "renewable": "Yes",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "American Power & Gas of Pennsylvania LLC",
           "rate": 0.1649,
           "rate_type": "Fixed",
@@ -9012,23 +9097,6 @@
           "website_url": "https://www.wglenergy.com/",
           "signup_url": "https://www.wglenergy.com/",
           "phone": "1-844-427-5945",
-          "renewable": "Yes",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Think Energy",
-          "rate": 0.168,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
-          "monthly_fee": null,
-          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "phone": "(833) 669 3080",
           "renewable": "Yes",
           "bundle_required": false,
           "service_area": null
@@ -9140,7 +9208,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 125,
-      "last_fetched": "2026-12-18T21:32:50.366798Z"
+      "last_fetched": "2026-12-19T00:59:56.781672Z"
     },
     "penelec": {
       "name": "Penelec",
@@ -11314,7 +11382,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 127,
-      "last_fetched": "2026-12-18T21:32:51.119899Z"
+      "last_fetched": "2026-12-19T00:59:57.261925Z"
     },
     "penn_power": {
       "name": "Penn Power",
@@ -13131,7 +13199,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 106,
-      "last_fetched": "2026-12-18T21:32:51.832836Z"
+      "last_fetched": "2026-12-19T00:59:57.772511Z"
     },
     "west_penn_power": {
       "name": "West Penn Power",
@@ -15029,6 +15097,23 @@
           "service_area": null
         },
         {
+          "name": "Think Energy",
+          "rate": 0.154,
+          "rate_type": "Fixed",
+          "rate_unit": "kWh",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
+          "monthly_fee": null,
+          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
+          "phone": "(833) 669 3080",
+          "renewable": "Yes",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "American Power & Gas of Pennsylvania LLC",
           "rate": 0.1549,
           "rate_type": "Fixed",
@@ -15058,23 +15143,6 @@
           "website_url": "https://www.picknrg.com/en/lp/mp/pa-choice.html",
           "signup_url": "https://www.picknrg.com/en/lp/mp/pa-choice.html",
           "phone": "855-692-8330",
-          "renewable": "Yes",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Think Energy",
-          "rate": 0.155,
-          "rate_type": "Fixed",
-          "rate_unit": "kWh",
-          "term_months": 12,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "Sign up and receive a $100 gift card. New Customers only. Eligibility rules apply. See www.thinkenergy.com/gift-card-promotion for more information.",
-          "monthly_fee": null,
-          "website_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "signup_url": "https://www.thinkenergy.com/?utm_source=rateboard&utm_medium=referral&utm_campaign=pennsylvania",
-          "phone": "(833) 669 3080",
           "renewable": "Yes",
           "bundle_required": false,
           "service_area": null
@@ -15220,7 +15288,7 @@
         "American Power & Gas of Pennsylvania LLC"
       ],
       "count": 122,
-      "last_fetched": "2026-12-18T21:32:52.547935Z"
+      "last_fetched": "2026-12-19T00:59:58.213136Z"
     }
   }
 }
