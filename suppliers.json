@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:08:27.135286Z",
+  "last_updated": "2026-12-23T18:37:23.091549Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2026-12-23T00:08:25.687707Z"
+      "last_fetched": "2026-12-23T18:37:21.530114Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-23T00:08:25.957570Z"
+      "last_fetched": "2026-12-23T18:37:21.784464Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1027,7 +1027,7 @@
       "suppliers": [
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.4015,
+          "rate": 0.408,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1630,7 +1630,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 40,
-      "last_fetched": "2026-12-23T00:08:26.342251Z"
+      "last_fetched": "2026-12-23T18:37:22.204932Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -2123,7 +2123,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-23T00:08:26.611603Z"
+      "last_fetched": "2026-12-23T18:37:22.504413Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2165,7 +2165,7 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.609,
+          "rate": 0.599,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -2346,7 +2346,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 14,
-      "last_fetched": "2026-12-23T00:08:26.825941Z"
+      "last_fetched": "2026-12-23T18:37:22.787128Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2839,7 +2839,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-23T00:08:27.135085Z"
+      "last_fetched": "2026-12-23T18:37:23.091359Z"
     }
   }
 }
