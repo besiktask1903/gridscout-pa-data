@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:42:50.734221Z",
+  "last_updated": "2026-12-23T00:08:27.135286Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -460,6 +460,21 @@
           "service_area": null
         },
         {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 0.499,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 8,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "City Power & Gas PA",
           "rate": 0.5076,
           "rate_type": "Fixed",
@@ -501,21 +516,6 @@
           "monthly_fee": null,
           "website_url": "https://www.verdeenergy.com/",
           "signup_url": "https://www.verdeenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 0.535,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 8,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
           "bundle_required": false,
           "service_area": null
         },
@@ -566,10 +566,25 @@
         },
         {
           "name": "Symmetry Energy Solutions LLC",
-          "rate": 0.579,
+          "rate": 0.555,
           "rate_type": "Fixed",
           "rate_unit": "therm",
           "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 0.579,
+          "rate_type": "Fixed",
+          "rate_unit": "therm",
+          "term_months": 24,
           "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
@@ -591,21 +606,6 @@
           "monthly_fee": null,
           "website_url": "http://www.constellation.com/rateboard",
           "signup_url": "http://www.constellation.com/rateboard",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 0.599,
-          "rate_type": "Fixed",
-          "rate_unit": "therm",
-          "term_months": 24,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
           "bundle_required": false,
           "service_area": null
         },
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2026-12-22T18:42:46.633562Z"
+      "last_fetched": "2026-12-23T00:08:25.687707Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-22T18:42:47.373115Z"
+      "last_fetched": "2026-12-23T00:08:25.957570Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1630,7 +1630,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 40,
-      "last_fetched": "2026-12-22T18:42:48.329199Z"
+      "last_fetched": "2026-12-23T00:08:26.342251Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -1701,6 +1701,21 @@
           "service_area": null
         },
         {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 3.89,
+          "rate_type": "Fixed",
+          "rate_unit": "Mcf",
+          "term_months": 8,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Pennsylvania Gas & Electric",
           "rate": 3.9,
           "rate_type": "Fixed",
@@ -1761,21 +1776,6 @@
           "service_area": null
         },
         {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 3.99,
-          "rate_type": "Fixed",
-          "rate_unit": "Mcf",
-          "term_months": 8,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
           "name": "American Power and Gas of Pennsylvania LLC",
           "rate": 4.25,
           "rate_type": "Variable",
@@ -1787,6 +1787,21 @@
           "monthly_fee": null,
           "website_url": "https://www.americanpowerandgas.com/",
           "signup_url": "https://www.americanpowerandgas.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
+          "name": "Symmetry Energy Solutions LLC",
+          "rate": 4.25,
+          "rate_type": "Fixed",
+          "rate_unit": "Mcf",
+          "term_months": 12,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
+          "monthly_fee": null,
+          "website_url": "https://symmetryenergy.com/pennsylvania/",
+          "signup_url": "https://symmetryenergy.com/pennsylvania/",
           "bundle_required": false,
           "service_area": null
         },
@@ -1870,7 +1885,7 @@
           "rate": 4.55,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
-          "term_months": 12,
+          "term_months": 24,
           "early_termination_fee": "No",
           "introductory": "No",
           "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
@@ -1922,21 +1937,6 @@
           "monthly_fee": null,
           "website_url": "https://www.wglenergy.com/",
           "signup_url": "https://www.wglenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Symmetry Energy Solutions LLC",
-          "rate": 4.75,
-          "rate_type": "Fixed",
-          "rate_unit": "Mcf",
-          "term_months": 24,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": "With this product, you get exclusive access to Symmetry Rewards, where you earn $50 in Reward Dollars every month. Use your rewards in over 500,000 ways including local deals, restaurants, movies, online shopping, gift cards and more. That adds up to $600 in Reward Dollars each year! Plus, great bonuses like gift card giveaways, product giveaways, cash giveaways, daily deals, and more. An active account and valid email address are required. Reward eligibility is at the sole discretion of Symmetry Energy Solutions. Access to Rewards account is through symmetryrewards.com.",
-          "monthly_fee": null,
-          "website_url": "https://symmetryenergy.com/pennsylvania/",
-          "signup_url": "https://symmetryenergy.com/pennsylvania/",
           "bundle_required": false,
           "service_area": null
         },
@@ -2123,7 +2123,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-22T18:42:49.105594Z"
+      "last_fetched": "2026-12-23T00:08:26.611603Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2346,7 +2346,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 14,
-      "last_fetched": "2026-12-22T18:42:49.878378Z"
+      "last_fetched": "2026-12-23T00:08:26.825941Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2839,7 +2839,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-22T18:42:50.734030Z"
+      "last_fetched": "2026-12-23T00:08:27.135085Z"
     }
   }
 }
