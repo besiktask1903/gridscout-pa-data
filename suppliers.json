@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T00:52:01.469754Z",
+  "last_updated": "2026-12-31T19:28:36.058349Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2026-12-31T00:52:00.084832Z"
+      "last_fetched": "2026-12-31T19:28:34.680366Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2026-12-31T00:52:00.351120Z"
+      "last_fetched": "2026-12-31T19:28:34.995361Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1027,7 +1027,7 @@
       "suppliers": [
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.3993,
+          "rate": 0.4087,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1630,15 +1630,15 @@
         "AAA Energy by Santanna"
       ],
       "count": 40,
-      "last_fetched": "2026-12-31T00:52:00.696326Z"
+      "last_fetched": "2026-12-31T19:28:35.359104Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
       "rate_unit": "Mcf",
-      "sco_rate": 3.5749,
+      "sco_rate": 3.2466,
       "sco_effective_date": null,
-      "sco_previous_rate": 3.1737,
-      "sco_previous_date": "2026-07-01",
+      "sco_previous_rate": 3.5749,
+      "sco_previous_date": "2026-10-01",
       "suppliers": [
         {
           "name": "Pennsylvania Energy",
@@ -2123,7 +2123,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-31T00:52:00.994943Z"
+      "last_fetched": "2026-12-31T19:28:35.602783Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2165,7 +2165,7 @@
         },
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.599,
+          "rate": 0.609,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -2346,7 +2346,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 14,
-      "last_fetched": "2026-12-31T00:52:01.205377Z"
+      "last_fetched": "2026-12-31T19:28:35.813228Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2839,7 +2839,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2026-12-31T00:52:01.469556Z"
+      "last_fetched": "2026-12-31T19:28:36.058154Z"
     }
   }
 }

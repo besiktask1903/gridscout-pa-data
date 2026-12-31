@@ -327,6 +327,14 @@
       "entity_name": "UGI Utilities",
       "old_rate": 0.73369,
       "new_rate": 0.73545
+    },
+    {
+      "date": "2026-12-31T19:28:29.568603Z",
+      "type": "utility_sco",
+      "entity_id": "peoples_gas",
+      "entity_name": "Peoples Natural Gas",
+      "old_rate": 3.5749,
+      "new_rate": 3.2466
     }
   ],
   "last_known_rates": {
@@ -339,7 +347,7 @@
     "electric_ptc_west_penn_power": 0.12386,
     "gas_sco_columbia_gas_pa": 0.3534,
     "gas_sco_national_fuel_gas": 0.54916,
-    "gas_sco_peoples_gas": 3.5749,
+    "gas_sco_peoples_gas": 3.2466,
     "gas_sco_pgw": 0.50139,
     "gas_sco_ugi_gas": 0.73545,
     "gas_sco_peco_gas": 0.58723
