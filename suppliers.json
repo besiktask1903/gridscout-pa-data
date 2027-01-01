@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:10:14.439864Z",
+  "last_updated": "2027-01-01T19:25:10.895940Z",
   "utilities": {
     "columbia_gas_pa": {
       "name": "Columbia Gas of Pennsylvania",
@@ -702,7 +702,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 46,
-      "last_fetched": "2027-01-01T01:10:13.069971Z"
+      "last_fetched": "2027-01-01T19:25:09.340968Z"
     },
     "national_fuel_gas": {
       "name": "National Fuel Gas",
@@ -1015,7 +1015,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 20,
-      "last_fetched": "2027-01-01T01:10:13.306677Z"
+      "last_fetched": "2027-01-01T19:25:09.644704Z"
     },
     "peco_gas": {
       "name": "PECO Gas",
@@ -1027,7 +1027,7 @@
       "suppliers": [
         {
           "name": "AAA Energy by Santanna",
-          "rate": 0.4087,
+          "rate": 0.408,
           "rate_type": "Fixed",
           "rate_unit": "Ccf",
           "term_months": 12,
@@ -1630,7 +1630,7 @@
         "AAA Energy by Santanna"
       ],
       "count": 40,
-      "last_fetched": "2027-01-01T01:10:13.655957Z"
+      "last_fetched": "2027-01-01T19:25:10.007653Z"
     },
     "peoples_gas": {
       "name": "Peoples Natural Gas",
@@ -1853,21 +1853,6 @@
         {
           "name": "Pennsylvania Energy",
           "rate": 4.39,
-          "rate_type": "Variable",
-          "rate_unit": "Mcf",
-          "term_months": null,
-          "early_termination_fee": "No",
-          "introductory": "No",
-          "promotional_details": null,
-          "monthly_fee": null,
-          "website_url": "https://www.pennsylvaniaenergy.com/",
-          "signup_url": "https://www.pennsylvaniaenergy.com/",
-          "bundle_required": false,
-          "service_area": null
-        },
-        {
-          "name": "Pennsylvania Energy",
-          "rate": 4.39,
           "rate_type": "Fixed",
           "rate_unit": "Mcf",
           "term_months": 24,
@@ -2016,6 +2001,21 @@
           "service_area": null
         },
         {
+          "name": "Pennsylvania Energy",
+          "rate": 5.09,
+          "rate_type": "Variable",
+          "rate_unit": "Mcf",
+          "term_months": null,
+          "early_termination_fee": "No",
+          "introductory": "No",
+          "promotional_details": null,
+          "monthly_fee": null,
+          "website_url": "https://www.pennsylvaniaenergy.com/",
+          "signup_url": "https://www.pennsylvaniaenergy.com/",
+          "bundle_required": false,
+          "service_area": null
+        },
+        {
           "name": "Verde Energy USA Pennsylvania LLC",
           "rate": 5.25,
           "rate_type": "Fixed",
@@ -2123,7 +2123,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2027-01-01T01:10:13.948832Z"
+      "last_fetched": "2027-01-01T19:25:10.326693Z"
     },
     "pgw": {
       "name": "Philadelphia Gas Works",
@@ -2346,7 +2346,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 14,
-      "last_fetched": "2027-01-01T01:10:14.159464Z"
+      "last_fetched": "2027-01-01T19:25:10.589676Z"
     },
     "ugi_gas": {
       "name": "UGI Utilities",
@@ -2839,7 +2839,7 @@
       ],
       "unlimited_suppliers": [],
       "count": 32,
-      "last_fetched": "2027-01-01T01:10:14.439667Z"
+      "last_fetched": "2027-01-01T19:25:10.895771Z"
     }
   }
 }
